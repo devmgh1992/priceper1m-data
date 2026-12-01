@@ -1,7 +1,7 @@
 {
- "count": 1820,
+ "count": 1823,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-11-30T08:24:53.343585+00:00",
+ "generated_at": "2026-12-01T02:05:43.311585+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -1414,6 +1414,46 @@
    "url": "/model/deepseek-deepseek-coder"
   },
   {
+   "cached_input_per_1m": 0.2,
+   "capabilities": {
+    "audio": true,
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 4,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Gemini 4 Argon",
+   "output_per_1m": 20,
+   "provider": "Google Gemini",
+   "provider_slug": "gemini",
+   "slug": "gemini-gemini-4-argon",
+   "url": "/model/gemini-gemini-4-argon"
+  },
+  {
+   "cached_input_per_1m": 0.2,
+   "capabilities": {
+    "audio": true,
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 4,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Gemini 4 Carbon",
+   "output_per_1m": 20,
+   "provider": "Google Gemini",
+   "provider_slug": "gemini",
+   "slug": "gemini-gemini-4-carbon",
+   "url": "/model/gemini-gemini-4-carbon"
+  },
+  {
    "cached_input_per_1m": 0.15,
    "capabilities": {
     "audio": true,
@@ -1544,46 +1584,6 @@
    "provider_slug": "gemini",
    "slug": "gemini-gemini-pro-latest",
    "url": "/model/gemini-gemini-pro-latest"
-  },
-  {
-   "cached_input_per_1m": 0.1,
-   "capabilities": {
-    "audio": true,
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true,
-    "vision": true
-   },
-   "context_window": 1048576,
-   "input_per_1m": 2,
-   "kind": "chat",
-   "max_output": 1048576,
-   "name": "Gemini 4 Argon",
-   "output_per_1m": 10,
-   "provider": "Google Gemini",
-   "provider_slug": "gemini",
-   "slug": "gemini-gemini-4-argon",
-   "url": "/model/gemini-gemini-4-argon"
-  },
-  {
-   "cached_input_per_1m": 0.1,
-   "capabilities": {
-    "audio": true,
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true,
-    "vision": true
-   },
-   "context_window": 1048576,
-   "input_per_1m": 2,
-   "kind": "chat",
-   "max_output": 1048576,
-   "name": "Gemini 4 Carbon",
-   "output_per_1m": 10,
-   "provider": "Google Gemini",
-   "provider_slug": "gemini",
-   "slug": "gemini-gemini-4-carbon",
-   "url": "/model/gemini-gemini-4-carbon"
   },
   {
    "cached_input_per_1m": 0.15,
@@ -6227,6 +6227,20 @@
    "provider_slug": "perplexity",
    "slug": "perplexity-claude-sonnet-4-6",
    "url": "/model/perplexity-claude-sonnet-4-6"
+  },
+  {
+   "cached_input_per_1m": 0.15,
+   "capabilities": {},
+   "context_window": null,
+   "input_per_1m": 3,
+   "kind": "chat",
+   "max_output": null,
+   "name": "Gemini 4 Neon",
+   "output_per_1m": 15,
+   "provider": "Perplexity",
+   "provider_slug": "perplexity",
+   "slug": "perplexity-gemini-4-neon",
+   "url": "/model/perplexity-gemini-4-neon"
   },
   {
    "cached_input_per_1m": 0.25,
@@ -21266,6 +21280,25 @@
    "url": "/model/fireworks-ai-ultramarine-1-flash-us"
   },
   {
+   "cached_input_per_1m": 0.015,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1040000,
+   "input_per_1m": 0.15,
+   "kind": "chat",
+   "max_output": null,
+   "name": "Inkling 2 Mini",
+   "output_per_1m": 0.5,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-inkling-2-mini",
+   "url": "/model/fireworks-ai-inkling-2-mini"
+  },
+  {
    "cached_input_per_1m": 0.028,
    "capabilities": {
     "reasoning": true,
@@ -22709,6 +22742,24 @@
    "provider_slug": "nebius",
    "slug": "nebius-qwen3-5-397b-a17b",
    "url": "/model/nebius-qwen3-5-397b-a17b"
+  },
+  {
+   "cached_input_per_1m": 0.012,
+   "capabilities": {
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.6,
+   "kind": "chat",
+   "max_output": null,
+   "name": "DeepSeek V4.1 Flash 1017 Fast",
+   "output_per_1m": 2.4,
+   "provider": "Nebius",
+   "provider_slug": "nebius",
+   "slug": "nebius-deepseek-v4-1-flash-1017-fast",
+   "url": "/model/nebius-deepseek-v4-1-flash-1017-fast"
   },
   {
    "cached_input_per_1m": null,
@@ -26607,6 +26658,24 @@
   {
    "cached_input_per_1m": null,
    "capabilities": {
+    "audio": true,
+    "reasoning": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 4,
+   "kind": "chat",
+   "max_output": 65535,
+   "name": "Gemini 4 Carbon",
+   "output_per_1m": 20,
+   "provider": "Replicate",
+   "provider_slug": "replicate",
+   "slug": "replicate-gemini-4-carbon",
+   "url": "/model/replicate-gemini-4-carbon"
+  },
+  {
+   "cached_input_per_1m": null,
+   "capabilities": {
     "prompt_caching": true,
     "tools": true,
     "vision": true
@@ -26844,24 +26913,6 @@
    "provider_slug": "replicate",
    "slug": "replicate-gpt-5-6-sol",
    "url": "/model/replicate-gpt-5-6-sol"
-  },
-  {
-   "cached_input_per_1m": null,
-   "capabilities": {
-    "audio": true,
-    "reasoning": true,
-    "vision": true
-   },
-   "context_window": 1048576,
-   "input_per_1m": 2,
-   "kind": "chat",
-   "max_output": 65535,
-   "name": "Gemini 4 Carbon",
-   "output_per_1m": 10,
-   "provider": "Replicate",
-   "provider_slug": "replicate",
-   "slug": "replicate-gemini-4-carbon",
-   "url": "/model/replicate-gemini-4-carbon"
   },
   {
    "cached_input_per_1m": null,
@@ -29250,12 +29301,52 @@
    "input_per_1m": 4,
    "kind": "chat",
    "max_output": 1048576,
+   "name": "Gemini 4 Argon",
+   "output_per_1m": 20,
+   "provider": "Google Vertex AI",
+   "provider_slug": "vertex_ai",
+   "slug": "vertex-ai-gemini-4-argon",
+   "url": "/model/vertex-ai-gemini-4-argon"
+  },
+  {
+   "cached_input_per_1m": 0.2,
+   "capabilities": {
+    "audio": true,
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 4,
+   "kind": "chat",
+   "max_output": 1048576,
    "name": "Gemini 4 Argon Cyber Permissive",
    "output_per_1m": 20,
    "provider": "Google Vertex AI",
    "provider_slug": "vertex_ai",
    "slug": "vertex-ai-gemini-4-argon-cyber-permissive",
    "url": "/model/vertex-ai-gemini-4-argon-cyber-permissive"
+  },
+  {
+   "cached_input_per_1m": 0.2,
+   "capabilities": {
+    "audio": true,
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 4,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Gemini 4 Carbon",
+   "output_per_1m": 20,
+   "provider": "Google Vertex AI",
+   "provider_slug": "vertex_ai",
+   "slug": "vertex-ai-gemini-4-carbon",
+   "url": "/model/vertex-ai-gemini-4-carbon"
   },
   {
    "cached_input_per_1m": 0.2,
@@ -29428,46 +29519,6 @@
    "provider_slug": "vertex_ai",
    "slug": "vertex-ai-grok-4-7",
    "url": "/model/vertex-ai-grok-4-7"
-  },
-  {
-   "cached_input_per_1m": 0.1,
-   "capabilities": {
-    "audio": true,
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true,
-    "vision": true
-   },
-   "context_window": 1048576,
-   "input_per_1m": 2,
-   "kind": "chat",
-   "max_output": 1048576,
-   "name": "Gemini 4 Argon",
-   "output_per_1m": 10,
-   "provider": "Google Vertex AI",
-   "provider_slug": "vertex_ai",
-   "slug": "vertex-ai-gemini-4-argon",
-   "url": "/model/vertex-ai-gemini-4-argon"
-  },
-  {
-   "cached_input_per_1m": 0.1,
-   "capabilities": {
-    "audio": true,
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true,
-    "vision": true
-   },
-   "context_window": 1048576,
-   "input_per_1m": 2,
-   "kind": "chat",
-   "max_output": 1048576,
-   "name": "Gemini 4 Carbon",
-   "output_per_1m": 10,
-   "provider": "Google Vertex AI",
-   "provider_slug": "vertex_ai",
-   "slug": "vertex-ai-gemini-4-carbon",
-   "url": "/model/vertex-ai-gemini-4-carbon"
   },
   {
    "cached_input_per_1m": 0.15,
@@ -29831,7 +29882,7 @@
    "url": "/model/vertex-ai-gemma-4-26b-a4b-it"
   },
   {
-   "cached_input_per_1m": null,
+   "cached_input_per_1m": 0.0375,
    "capabilities": {},
    "context_window": null,
    "input_per_1m": 0.15,
@@ -29863,7 +29914,7 @@
    "url": "/model/vertex-ai-muse-ember-1-0"
   },
   {
-   "cached_input_per_1m": null,
+   "cached_input_per_1m": 0.01875,
    "capabilities": {},
    "context_window": null,
    "input_per_1m": 0.075,

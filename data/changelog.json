@@ -1,5 +1,5 @@
 {
- "count_changes": 1211,
+ "count_changes": 1214,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -179,6 +179,26 @@
     },
     {
      "field": null,
+     "name": "Gemini 4 Argon",
+     "new": 4,
+     "old": null,
+     "pct": null,
+     "provider": "Google Gemini",
+     "slug": "gemini-gemini-4-argon",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Gemini 4 Carbon",
+     "new": 4,
+     "old": null,
+     "pct": null,
+     "provider": "Google Gemini",
+     "slug": "gemini-gemini-4-carbon",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Gemini 4 Neon",
      "new": 3,
      "old": null,
@@ -256,26 +276,6 @@
      "provider": "Google Gemini",
      "slug": "gemini-gemini-pro-latest",
      "type": "changed"
-    },
-    {
-     "field": null,
-     "name": "Gemini 4 Argon",
-     "new": 2,
-     "old": null,
-     "pct": null,
-     "provider": "Google Gemini",
-     "slug": "gemini-gemini-4-argon",
-     "type": "added"
-    },
-    {
-     "field": null,
-     "name": "Gemini 4 Carbon",
-     "new": 2,
-     "old": null,
-     "pct": null,
-     "provider": "Google Gemini",
-     "slug": "gemini-gemini-4-carbon",
-     "type": "added"
     },
     {
      "field": "max_output",
@@ -1245,6 +1245,16 @@
      "pct": null,
      "provider": "Perplexity",
      "slug": "perplexity-gpt-5-3-codex",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Gemini 4 Neon",
+     "new": 3,
+     "old": null,
+     "pct": null,
+     "provider": "Perplexity",
+     "slug": "perplexity-gemini-4-neon",
      "type": "added"
     },
     {
@@ -5658,6 +5668,16 @@
      "type": "added"
     },
     {
+     "field": null,
+     "name": "Inkling 2 Mini",
+     "new": 0.15,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-inkling-2-mini",
+     "type": "added"
+    },
+    {
      "field": "context_window",
      "name": "Llama V3p1 8b Instruct",
      "new": 131072,
@@ -5956,6 +5976,16 @@
      "provider": "Nebius",
      "slug": "nebius-qwen3-5-397b-a17b",
      "type": "changed"
+    },
+    {
+     "field": null,
+     "name": "DeepSeek V4.1 Flash 1017 Fast",
+     "new": 0.6,
+     "old": null,
+     "pct": null,
+     "provider": "Nebius",
+     "slug": "nebius-deepseek-v4-1-flash-1017-fast",
+     "type": "added"
     },
     {
      "field": null,
@@ -6409,6 +6439,16 @@
     },
     {
      "field": null,
+     "name": "Gemini 4 Carbon",
+     "new": 4,
+     "old": null,
+     "pct": null,
+     "provider": "Replicate",
+     "slug": "replicate-gemini-4-carbon",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Claude Sonnet 4.6",
      "new": 3,
      "old": null,
@@ -6465,16 +6505,6 @@
      "pct": null,
      "provider": "Replicate",
      "slug": "replicate-gpt-5-6-sol",
-     "type": "added"
-    },
-    {
-     "field": null,
-     "name": "Gemini 4 Carbon",
-     "new": 2,
-     "old": null,
-     "pct": null,
-     "provider": "Replicate",
-     "slug": "replicate-gemini-4-carbon",
      "type": "added"
     },
     {
@@ -7529,12 +7559,32 @@
     },
     {
      "field": null,
+     "name": "Gemini 4 Argon",
+     "new": 4,
+     "old": null,
+     "pct": null,
+     "provider": "Google Vertex AI",
+     "slug": "vertex-ai-gemini-4-argon",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Gemini 4 Argon Cyber Permissive",
      "new": 4,
      "old": null,
      "pct": null,
      "provider": "Google Vertex AI",
      "slug": "vertex-ai-gemini-4-argon-cyber-permissive",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Gemini 4 Carbon",
+     "new": 4,
+     "old": null,
+     "pct": null,
+     "provider": "Google Vertex AI",
+     "slug": "vertex-ai-gemini-4-carbon",
      "type": "added"
     },
     {
@@ -7585,26 +7635,6 @@
      "pct": null,
      "provider": "Google Vertex AI",
      "slug": "vertex-ai-grok-4-7",
-     "type": "added"
-    },
-    {
-     "field": null,
-     "name": "Gemini 4 Argon",
-     "new": 2,
-     "old": null,
-     "pct": null,
-     "provider": "Google Vertex AI",
-     "slug": "vertex-ai-gemini-4-argon",
-     "type": "added"
-    },
-    {
-     "field": null,
-     "name": "Gemini 4 Carbon",
-     "new": 2,
-     "old": null,
-     "pct": null,
-     "provider": "Google Vertex AI",
-     "slug": "vertex-ai-gemini-4-carbon",
      "type": "added"
     },
     {
@@ -12118,9 +12148,9 @@
      "type": "removed"
     }
    ],
-   "count": 1211,
-   "date": "2026-11-30",
-   "generated_at": "2026-11-30T08:24:53.343585+00:00"
+   "count": 1214,
+   "date": "2026-12-01",
+   "generated_at": "2026-12-01T02:05:43.311585+00:00"
   },
   {
    "baseline": true,
