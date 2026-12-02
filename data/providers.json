@@ -1,8 +1,8 @@
 {
  "count": 34,
  "docs": "Prices are USD per 1,000,000 tokens. min/max input price across the provider's tracked chat models.",
- "endpoints_tracked": 1823,
- "generated_at": "2026-12-01T02:05:43.311585+00:00",
+ "endpoints_tracked": 1826,
+ "generated_at": "2026-12-02T02:32:57.652769+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "providers": [
   {
@@ -98,7 +98,7 @@
    "label": "Mistral AI",
    "max_input_per_1m": 2,
    "min_input_per_1m": 0,
-   "models": 54,
+   "models": 55,
    "provider": "mistral"
   },
   {
@@ -263,19 +263,19 @@
   },
   {
    "category": "platform",
+   "label": "Jina AI",
+   "max_input_per_1m": 0.05,
+   "min_input_per_1m": 0.02,
+   "models": 6,
+   "provider": "jina_ai"
+  },
+  {
+   "category": "platform",
    "label": "OpenRouter",
    "max_input_per_1m": 8,
    "min_input_per_1m": 0.09,
    "models": 6,
    "provider": "openrouter"
-  },
-  {
-   "category": "platform",
-   "label": "Jina AI",
-   "max_input_per_1m": 0.05,
-   "min_input_per_1m": 0.02,
-   "models": 4,
-   "provider": "jina_ai"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "count_changes": 1214,
+ "count_changes": 1234,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -629,6 +629,16 @@
     },
     {
      "field": null,
+     "name": "Glm 5",
+     "new": 1.4,
+     "old": null,
+     "pct": null,
+     "provider": "Mistral AI",
+     "slug": "mistral-glm-5-latest",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Mistral Large 4",
      "new": 0.7,
      "old": null,
@@ -818,6 +828,16 @@
      "type": "changed"
     },
     {
+     "field": "output_per_1m",
+     "name": "Voxtral Small 2507",
+     "new": 0.3,
+     "old": 0.4,
+     "pct": -25,
+     "provider": "Mistral AI",
+     "slug": "mistral-voxtral-small-2507",
+     "type": "changed"
+    },
+    {
      "field": "cached_input_per_1m",
      "name": "Voxtral Small 2507",
      "new": 0.01,
@@ -825,6 +845,16 @@
      "pct": null,
      "provider": "Mistral AI",
      "slug": "mistral-voxtral-small-2507",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "Voxtral Small",
+     "new": 0.3,
+     "old": 0.4,
+     "pct": -25,
+     "provider": "Mistral AI",
+     "slug": "mistral-voxtral-small-latest",
      "type": "changed"
     },
     {
@@ -998,6 +1028,146 @@
      "type": "added"
     },
     {
+     "field": "input_per_1m",
+     "name": "GPT 5.6",
+     "new": 5,
+     "old": 4,
+     "pct": 25,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-5-6",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "GPT 5.6",
+     "new": 30,
+     "old": 20,
+     "pct": 50,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-5-6",
+     "type": "changed"
+    },
+    {
+     "field": "cached_input_per_1m",
+     "name": "GPT 5.6",
+     "new": 0.5,
+     "old": 0.4,
+     "pct": 25,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-5-6",
+     "type": "changed"
+    },
+    {
+     "field": "input_per_1m",
+     "name": "GPT 5.6 Sol",
+     "new": 5,
+     "old": 4,
+     "pct": 25,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-5-6-sol",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "GPT 5.6 Sol",
+     "new": 30,
+     "old": 20,
+     "pct": 50,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-5-6-sol",
+     "type": "changed"
+    },
+    {
+     "field": "cached_input_per_1m",
+     "name": "GPT 5.6 Sol",
+     "new": 0.5,
+     "old": 0.4,
+     "pct": 25,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-5-6-sol",
+     "type": "changed"
+    },
+    {
+     "field": "input_per_1m",
+     "name": "Daybreak Blue",
+     "new": 5,
+     "old": 4,
+     "pct": 25,
+     "provider": "OpenAI",
+     "slug": "openai-daybreak-blue-latest",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "Daybreak Blue",
+     "new": 30,
+     "old": 20,
+     "pct": 50,
+     "provider": "OpenAI",
+     "slug": "openai-daybreak-blue-latest",
+     "type": "changed"
+    },
+    {
+     "field": "cached_input_per_1m",
+     "name": "Daybreak Blue",
+     "new": 0.5,
+     "old": 0.4,
+     "pct": 25,
+     "provider": "OpenAI",
+     "slug": "openai-daybreak-blue-latest",
+     "type": "changed"
+    },
+    {
+     "field": "context_window",
+     "name": "Daybreak Blue",
+     "new": 922000,
+     "old": 1050000,
+     "pct": -12.19,
+     "provider": "OpenAI",
+     "slug": "openai-daybreak-blue-latest",
+     "type": "changed"
+    },
+    {
+     "field": "input_per_1m",
+     "name": "GPT Daybreak Blue",
+     "new": 5,
+     "old": 4,
+     "pct": 25,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-daybreak-blue-latest",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "GPT Daybreak Blue",
+     "new": 30,
+     "old": 20,
+     "pct": 50,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-daybreak-blue-latest",
+     "type": "changed"
+    },
+    {
+     "field": "cached_input_per_1m",
+     "name": "GPT Daybreak Blue",
+     "new": 0.5,
+     "old": 0.4,
+     "pct": 25,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-daybreak-blue-latest",
+     "type": "changed"
+    },
+    {
+     "field": "context_window",
+     "name": "GPT Daybreak Blue",
+     "new": 922000,
+     "old": 1050000,
+     "pct": -12.19,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-daybreak-blue-latest",
+     "type": "changed"
+    },
+    {
      "field": "context_window",
      "name": "Chat",
      "new": 272000,
@@ -1026,26 +1196,6 @@
      "provider": "OpenAI",
      "slug": "openai-gpt-rosalind-discovery",
      "type": "added"
-    },
-    {
-     "field": "context_window",
-     "name": "Daybreak Blue",
-     "new": 922000,
-     "old": 1050000,
-     "pct": -12.19,
-     "provider": "OpenAI",
-     "slug": "openai-daybreak-blue-latest",
-     "type": "changed"
-    },
-    {
-     "field": "context_window",
-     "name": "GPT Daybreak Blue",
-     "new": 922000,
-     "old": 1050000,
-     "pct": -12.19,
-     "provider": "OpenAI",
-     "slug": "openai-gpt-daybreak-blue-latest",
-     "type": "changed"
     },
     {
      "field": null,
@@ -3818,6 +3968,66 @@
      "type": "added"
     },
     {
+     "field": "input_per_1m",
+     "name": "Databricks GPT 5 6 Sol",
+     "new": 5.00003,
+     "old": 4.00001,
+     "pct": 25,
+     "provider": "Databricks",
+     "slug": "databricks-databricks-gpt-5-6-sol",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "Databricks GPT 5 6 Sol",
+     "new": 29.99997,
+     "old": 19.99998,
+     "pct": 50,
+     "provider": "Databricks",
+     "slug": "databricks-databricks-gpt-5-6-sol",
+     "type": "changed"
+    },
+    {
+     "field": "cached_input_per_1m",
+     "name": "Databricks GPT 5 6 Sol",
+     "new": 0.50001,
+     "old": 0.39998,
+     "pct": 25.01,
+     "provider": "Databricks",
+     "slug": "databricks-databricks-gpt-5-6-sol",
+     "type": "changed"
+    },
+    {
+     "field": null,
+     "name": "Databricks Gemini 4 Argon",
+     "new": 5.00003,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-databricks-gemini-4-argon",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Databricks Gemini 4 Carbon",
+     "new": 5.00003,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-databricks-gemini-4-carbon",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "System.ai.gemini 4 Carbon",
+     "new": 5.00003,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-system-ai-gemini-4-carbon",
+     "type": "added"
+    },
+    {
      "field": null,
      "name": "Databricks Claude Opus 5 5",
      "new": 4.00001,
@@ -3830,7 +4040,7 @@
     {
      "field": null,
      "name": "System.ai.gemini 4 Neon",
-     "new": 3,
+     "new": 3.74997,
      "old": null,
      "pct": null,
      "provider": "Databricks",
@@ -3849,42 +4059,12 @@
     },
     {
      "field": null,
-     "name": "Databricks Gemini 4 Argon",
-     "new": 2.49998,
-     "old": null,
-     "pct": null,
-     "provider": "Databricks",
-     "slug": "databricks-databricks-gemini-4-argon",
-     "type": "added"
-    },
-    {
-     "field": null,
      "name": "Databricks Grok 4 7",
      "new": 2.49998,
      "old": null,
      "pct": null,
      "provider": "Databricks",
      "slug": "databricks-databricks-grok-4-7",
-     "type": "added"
-    },
-    {
-     "field": null,
-     "name": "Databricks Gemini 4 Carbon",
-     "new": 2.49998,
-     "old": null,
-     "pct": null,
-     "provider": "Databricks",
-     "slug": "databricks-databricks-gemini-4-carbon",
-     "type": "added"
-    },
-    {
-     "field": null,
-     "name": "System.ai.gemini 4 Carbon",
-     "new": 2.49998,
-     "old": null,
-     "pct": null,
-     "provider": "Databricks",
-     "slug": "databricks-system-ai-gemini-4-carbon",
      "type": "added"
     },
     {
@@ -5786,6 +5966,26 @@
      "provider": "Groq",
      "slug": "groq-gpt-oss-safeguard-20b",
      "type": "changed"
+    },
+    {
+     "field": null,
+     "name": "Jina Embeddings V3",
+     "new": 0.05,
+     "old": null,
+     "pct": null,
+     "provider": "Jina AI",
+     "slug": "jina-ai-jina-embeddings-v3",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Jina Clip V2",
+     "new": 0.05,
+     "old": null,
+     "pct": null,
+     "provider": "Jina AI",
+     "slug": "jina-ai-jina-clip-v2",
+     "type": "added"
     },
     {
      "field": null,
@@ -12148,9 +12348,9 @@
      "type": "removed"
     }
    ],
-   "count": 1214,
-   "date": "2026-12-01",
-   "generated_at": "2026-12-01T02:05:43.311585+00:00"
+   "count": 1234,
+   "date": "2026-12-02",
+   "generated_at": "2026-12-02T02:32:57.652769+00:00"
   },
   {
    "baseline": true,
