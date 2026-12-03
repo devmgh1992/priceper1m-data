@@ -1,7 +1,7 @@
 {
- "count": 1826,
+ "count": 1831,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-02T02:32:57.652769+00:00",
+ "generated_at": "2026-12-03T07:23:42.957499+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -2734,6 +2734,25 @@
    "provider_slug": "mistral",
    "slug": "mistral-zai-glm-5-3",
    "url": "/model/mistral-zai-glm-5-3"
+  },
+  {
+   "cached_input_per_1m": 0.14,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.4,
+   "kind": "chat",
+   "max_output": 128000,
+   "name": "Zai Glm 5 4",
+   "output_per_1m": 4.4,
+   "provider": "Mistral AI",
+   "provider_slug": "mistral",
+   "slug": "mistral-zai-glm-5-4",
+   "url": "/model/mistral-zai-glm-5-4"
   },
   {
    "cached_input_per_1m": 0.14,
@@ -6247,7 +6266,9 @@
   },
   {
    "cached_input_per_1m": 0.15,
-   "capabilities": {},
+   "capabilities": {
+    "tools": true
+   },
    "context_window": null,
    "input_per_1m": 3,
    "kind": "chat",
@@ -10264,6 +10285,25 @@
    "url": "/model/baseten-glm-5-2"
   },
   {
+   "cached_input_per_1m": 0.14,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.4,
+   "kind": "chat",
+   "max_output": 262144,
+   "name": "GLM 5.4",
+   "output_per_1m": 4.4,
+   "provider": "Baseten",
+   "provider_slug": "baseten",
+   "slug": "baseten-glm-5-4",
+   "url": "/model/baseten-glm-5-4"
+  },
+  {
    "cached_input_per_1m": 0.132,
    "capabilities": {
     "prompt_caching": true,
@@ -13985,6 +14025,25 @@
    "url": "/model/databricks-databricks-kimi-k3"
   },
   {
+   "cached_input_per_1m": 0.30002,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1000000,
+   "input_per_1m": 2.99999,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "System.ai.kimi K3",
+   "output_per_1m": 15.00002,
+   "provider": "Databricks",
+   "provider_slug": "databricks",
+   "slug": "databricks-system-ai-kimi-k3",
+   "url": "/model/databricks-system-ai-kimi-k3"
+  },
+  {
    "cached_input_per_1m": 2.49998,
    "capabilities": {
     "vision": true
@@ -14136,7 +14195,8 @@
    "capabilities": {
     "prompt_caching": true,
     "reasoning": true,
-    "tools": true
+    "tools": true,
+    "vision": true
    },
    "context_window": 1000000,
    "input_per_1m": 1.99997,
@@ -17747,25 +17807,6 @@
    "url": "/model/fireworks-ai-glm-fast-latest"
   },
   {
-   "cached_input_per_1m": 0.21,
-   "capabilities": {
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true,
-    "vision": true
-   },
-   "context_window": 1048576,
-   "input_per_1m": 2.1,
-   "kind": "chat",
-   "max_output": 131072,
-   "name": "Kimi K3 Spot",
-   "output_per_1m": 10.5,
-   "provider": "Fireworks AI",
-   "provider_slug": "fireworks_ai",
-   "slug": "fireworks-ai-kimi-k3-spot",
-   "url": "/model/fireworks-ai-kimi-k3-spot"
-  },
-  {
    "cached_input_per_1m": 0.3,
    "capabilities": {
     "reasoning": true,
@@ -17874,6 +17915,25 @@
    "provider_slug": "fireworks_ai",
    "slug": "fireworks-ai-kimi-k2p7-code-fast",
    "url": "/model/fireworks-ai-kimi-k2p7-code-fast"
+  },
+  {
+   "cached_input_per_1m": 0.15,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.5,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Kimi K3 Spot",
+   "output_per_1m": 7.5,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-kimi-k3-spot",
+   "url": "/model/fireworks-ai-kimi-k3-spot"
   },
   {
    "cached_input_per_1m": 0.075,
@@ -22042,18 +22102,18 @@
    "url": "/model/groq-qwen3-8-27b"
   },
   {
-   "cached_input_per_1m": 0.075,
+   "cached_input_per_1m": 0.165,
    "capabilities": {
     "prompt_caching": true,
     "reasoning": true,
     "tools": true
    },
    "context_window": 131072,
-   "input_per_1m": 0.15,
+   "input_per_1m": 0.33,
    "kind": "chat",
    "max_output": 65536,
    "name": "GPT Oss 120b",
-   "output_per_1m": 0.6,
+   "output_per_1m": 0.71,
    "provider": "Groq",
    "provider_slug": "groq",
    "slug": "groq-gpt-oss-120b",
@@ -22550,6 +22610,24 @@
    "provider_slug": "nebius",
    "slug": "nebius-glm-5-2",
    "url": "/model/nebius-glm-5-2"
+  },
+  {
+   "cached_input_per_1m": 0.26,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.4,
+   "kind": "chat",
+   "max_output": null,
+   "name": "GLM 5.4",
+   "output_per_1m": 4.4,
+   "provider": "Nebius",
+   "provider_slug": "nebius",
+   "slug": "nebius-glm-5-4",
+   "url": "/model/nebius-glm-5-4"
   },
   {
    "cached_input_per_1m": 0.26,
@@ -28367,6 +28445,25 @@
    "provider_slug": "together_ai",
    "slug": "together-ai-glm-5",
    "url": "/model/together-ai-glm-5"
+  },
+  {
+   "cached_input_per_1m": 0.1,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Step 5",
+   "output_per_1m": 2.7,
+   "provider": "Together AI",
+   "provider_slug": "together_ai",
+   "slug": "together-ai-step-5",
+   "url": "/model/together-ai-step-5"
   },
   {
    "cached_input_per_1m": 0.19,

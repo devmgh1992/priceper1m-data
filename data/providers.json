@@ -1,8 +1,8 @@
 {
  "count": 34,
  "docs": "Prices are USD per 1,000,000 tokens. min/max input price across the provider's tracked chat models.",
- "endpoints_tracked": 1826,
- "generated_at": "2026-12-02T02:32:57.652769+00:00",
+ "endpoints_tracked": 1831,
+ "generated_at": "2026-12-03T07:23:42.957499+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "providers": [
   {
@@ -66,7 +66,7 @@
    "label": "Databricks",
    "max_input_per_1m": 29.99997,
    "min_input_per_1m": 0.02002,
-   "models": 88,
+   "models": 89,
    "provider": "databricks"
   },
   {
@@ -74,7 +74,7 @@
    "label": "Together AI",
    "max_input_per_1m": 3.5,
    "min_input_per_1m": 0,
-   "models": 85,
+   "models": 86,
    "provider": "together_ai"
   },
   {
@@ -90,7 +90,7 @@
    "label": "Nebius",
    "max_input_per_1m": 3,
    "min_input_per_1m": 0.01,
-   "models": 68,
+   "models": 69,
    "provider": "nebius"
   },
   {
@@ -98,7 +98,7 @@
    "label": "Mistral AI",
    "max_input_per_1m": 2,
    "min_input_per_1m": 0,
-   "models": 55,
+   "models": 56,
    "provider": "mistral"
   },
   {
@@ -130,7 +130,7 @@
    "label": "Baseten",
    "max_input_per_1m": 3,
    "min_input_per_1m": 0.1,
-   "models": 33,
+   "models": 34,
    "provider": "baseten"
   },
   {

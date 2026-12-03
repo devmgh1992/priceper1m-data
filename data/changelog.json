@@ -1,5 +1,5 @@
 {
- "count_changes": 1234,
+ "count_changes": 1242,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -605,6 +605,16 @@
      "pct": null,
      "provider": "Mistral AI",
      "slug": "mistral-zai-glm-5-3",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Zai Glm 5 4",
+     "new": 1.4,
+     "old": null,
+     "pct": null,
+     "provider": "Mistral AI",
+     "slug": "mistral-zai-glm-5-4",
      "type": "added"
     },
     {
@@ -2659,6 +2669,16 @@
     },
     {
      "field": null,
+     "name": "GLM 5.4",
+     "new": 1.4,
+     "old": null,
+     "pct": null,
+     "provider": "Baseten",
+     "slug": "baseten-glm-5-4",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "DeepSeek V4 Pro 0813",
      "new": 1.32,
      "old": null,
@@ -4049,6 +4069,16 @@
     },
     {
      "field": null,
+     "name": "System.ai.kimi K3",
+     "new": 2.99999,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-system-ai-kimi-k3",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Databricks Gemini 3 Pro Image",
      "new": 2.49998,
      "old": null,
@@ -5369,16 +5399,6 @@
     },
     {
      "field": null,
-     "name": "Kimi K3 Spot",
-     "new": 2.1,
-     "old": null,
-     "pct": null,
-     "provider": "Fireworks AI",
-     "slug": "fireworks-ai-kimi-k3-spot",
-     "type": "added"
-    },
-    {
-     "field": null,
      "name": "Kimi",
      "new": 2,
      "old": null,
@@ -5405,6 +5425,16 @@
      "pct": null,
      "provider": "Fireworks AI",
      "slug": "fireworks-ai-kimi-k3p1-pro",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Kimi K3 Spot",
+     "new": 1.5,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-kimi-k3-spot",
      "type": "added"
     },
     {
@@ -5958,6 +5988,36 @@
      "type": "changed"
     },
     {
+     "field": "input_per_1m",
+     "name": "GPT Oss 120b",
+     "new": 0.33,
+     "old": 0.15,
+     "pct": 120,
+     "provider": "Groq",
+     "slug": "groq-gpt-oss-120b",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "GPT Oss 120b",
+     "new": 0.71,
+     "old": 0.6,
+     "pct": 18.33,
+     "provider": "Groq",
+     "slug": "groq-gpt-oss-120b",
+     "type": "changed"
+    },
+    {
+     "field": "cached_input_per_1m",
+     "name": "GPT Oss 120b",
+     "new": 0.165,
+     "old": 0.075,
+     "pct": 120,
+     "provider": "Groq",
+     "slug": "groq-gpt-oss-120b",
+     "type": "changed"
+    },
+    {
      "field": "cached_input_per_1m",
      "name": "GPT Oss Safeguard 20b",
      "new": 0.0375,
@@ -6086,6 +6146,16 @@
      "provider": "Nebius",
      "slug": "nebius-glm-5-2",
      "type": "changed"
+    },
+    {
+     "field": null,
+     "name": "GLM 5.4",
+     "new": 1.4,
+     "old": null,
+     "pct": null,
+     "provider": "Nebius",
+     "slug": "nebius-glm-5-4",
+     "type": "added"
     },
     {
      "field": null,
@@ -7186,6 +7256,16 @@
      "provider": "Together AI",
      "slug": "together-ai-glm-5",
      "type": "changed"
+    },
+    {
+     "field": null,
+     "name": "Step 5",
+     "new": 1,
+     "old": null,
+     "pct": null,
+     "provider": "Together AI",
+     "slug": "together-ai-step-5",
+     "type": "added"
     },
     {
      "field": "max_output",
@@ -12348,9 +12428,9 @@
      "type": "removed"
     }
    ],
-   "count": 1234,
-   "date": "2026-12-02",
-   "generated_at": "2026-12-02T02:32:57.652769+00:00"
+   "count": 1242,
+   "date": "2026-12-03",
+   "generated_at": "2026-12-03T07:23:42.957499+00:00"
   },
   {
    "baseline": true,
