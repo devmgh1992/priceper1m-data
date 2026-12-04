@@ -1,7 +1,7 @@
 {
  "count": 1831,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-03T07:23:42.957499+00:00",
+ "generated_at": "2026-12-04T07:56:36.350186+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -6178,6 +6178,38 @@
    "input_per_1m": 4,
    "kind": "chat",
    "max_output": null,
+   "name": "Gemini 4 Argon",
+   "output_per_1m": 20,
+   "provider": "Perplexity",
+   "provider_slug": "perplexity",
+   "slug": "perplexity-gemini-4-argon",
+   "url": "/model/perplexity-gemini-4-argon"
+  },
+  {
+   "cached_input_per_1m": 0.2,
+   "capabilities": {
+    "tools": true
+   },
+   "context_window": null,
+   "input_per_1m": 4,
+   "kind": "chat",
+   "max_output": null,
+   "name": "Gemini 4 Carbon",
+   "output_per_1m": 20,
+   "provider": "Perplexity",
+   "provider_slug": "perplexity",
+   "slug": "perplexity-gemini-4-carbon",
+   "url": "/model/perplexity-gemini-4-carbon"
+  },
+  {
+   "cached_input_per_1m": 0.2,
+   "capabilities": {
+    "tools": true
+   },
+   "context_window": null,
+   "input_per_1m": 4,
+   "kind": "chat",
+   "max_output": null,
    "name": "Claude Opus 5 5",
    "output_per_1m": 20,
    "provider": "Perplexity",
@@ -6375,38 +6407,6 @@
    "provider_slug": "perplexity",
    "slug": "perplexity-gemini-3-1-pro-preview",
    "url": "/model/perplexity-gemini-3-1-pro-preview"
-  },
-  {
-   "cached_input_per_1m": 0.1,
-   "capabilities": {
-    "tools": true
-   },
-   "context_window": null,
-   "input_per_1m": 2,
-   "kind": "chat",
-   "max_output": null,
-   "name": "Gemini 4 Argon",
-   "output_per_1m": 10,
-   "provider": "Perplexity",
-   "provider_slug": "perplexity",
-   "slug": "perplexity-gemini-4-argon",
-   "url": "/model/perplexity-gemini-4-argon"
-  },
-  {
-   "cached_input_per_1m": 0.1,
-   "capabilities": {
-    "tools": true
-   },
-   "context_window": null,
-   "input_per_1m": 2,
-   "kind": "chat",
-   "max_output": null,
-   "name": "Gemini 4 Carbon",
-   "output_per_1m": 10,
-   "provider": "Perplexity",
-   "provider_slug": "perplexity",
-   "slug": "perplexity-gemini-4-carbon",
-   "url": "/model/perplexity-gemini-4-carbon"
   },
   {
    "cached_input_per_1m": 0.5,
@@ -10285,7 +10285,7 @@
    "url": "/model/baseten-glm-5-2"
   },
   {
-   "cached_input_per_1m": 0.14,
+   "cached_input_per_1m": 0.18,
    "capabilities": {
     "prompt_caching": true,
     "reasoning": true,
@@ -14116,25 +14116,25 @@
    "url": "/model/databricks-databricks-gpt-5-4"
   },
   {
-   "cached_input_per_1m": 0.62503,
+   "cached_input_per_1m": 0.50002,
    "capabilities": {
     "prompt_caching": true,
     "reasoning": true,
     "tools": true
    },
    "context_window": 500000,
-   "input_per_1m": 2.49998,
+   "input_per_1m": 1.99998,
    "kind": "chat",
    "max_output": null,
    "name": "Databricks Grok 4 6",
-   "output_per_1m": 7.50001,
+   "output_per_1m": 6.00001,
    "provider": "Databricks",
    "provider_slug": "databricks",
    "slug": "databricks-databricks-grok-4-6",
    "url": "/model/databricks-databricks-grok-4-6"
   },
   {
-   "cached_input_per_1m": 0.62503,
+   "cached_input_per_1m": 0.50002,
    "capabilities": {
     "prompt_caching": true,
     "reasoning": true,
@@ -14142,11 +14142,11 @@
     "vision": true
    },
    "context_window": 500000,
-   "input_per_1m": 2.49998,
+   "input_per_1m": 1.99998,
    "kind": "chat",
    "max_output": 500000,
    "name": "Databricks Grok 4 7",
-   "output_per_1m": 7.50001,
+   "output_per_1m": 6.00001,
    "provider": "Databricks",
    "provider_slug": "databricks",
    "slug": "databricks-databricks-grok-4-7",

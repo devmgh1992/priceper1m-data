@@ -2,7 +2,7 @@
  "count": 34,
  "docs": "Prices are USD per 1,000,000 tokens. min/max input price across the provider's tracked chat models.",
  "endpoints_tracked": 1831,
- "generated_at": "2026-12-03T07:23:42.957499+00:00",
+ "generated_at": "2026-12-04T07:56:36.350186+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "providers": [
   {
