@@ -1,7 +1,7 @@
 {
  "count": 1831,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-04T20:51:44.195634+00:00",
+ "generated_at": "2026-12-05T07:48:08.602191+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -22120,36 +22120,36 @@
    "url": "/model/groq-gpt-oss-120b"
   },
   {
-   "cached_input_per_1m": 0.0375,
+   "cached_input_per_1m": 0.09,
    "capabilities": {
     "prompt_caching": true,
     "reasoning": true,
     "tools": true
    },
    "context_window": 131072,
-   "input_per_1m": 0.075,
+   "input_per_1m": 0.17,
    "kind": "chat",
    "max_output": 65536,
    "name": "GPT Oss 20b",
-   "output_per_1m": 0.3,
+   "output_per_1m": 0.36,
    "provider": "Groq",
    "provider_slug": "groq",
    "slug": "groq-gpt-oss-20b",
    "url": "/model/groq-gpt-oss-20b"
   },
   {
-   "cached_input_per_1m": 0.0375,
+   "cached_input_per_1m": 0.09,
    "capabilities": {
     "prompt_caching": true,
     "reasoning": true,
     "tools": true
    },
    "context_window": 131072,
-   "input_per_1m": 0.075,
+   "input_per_1m": 0.17,
    "kind": "chat",
    "max_output": 65536,
    "name": "GPT Oss Safeguard 20b",
-   "output_per_1m": 0.3,
+   "output_per_1m": 0.36,
    "provider": "Groq",
    "provider_slug": "groq",
    "slug": "groq-gpt-oss-safeguard-20b",

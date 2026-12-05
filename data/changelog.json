@@ -1,5 +1,5 @@
 {
- "count_changes": 1245,
+ "count_changes": 1250,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -6048,11 +6048,61 @@
      "type": "changed"
     },
     {
+     "field": "input_per_1m",
+     "name": "GPT Oss 20b",
+     "new": 0.17,
+     "old": 0.075,
+     "pct": 126.67,
+     "provider": "Groq",
+     "slug": "groq-gpt-oss-20b",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "GPT Oss 20b",
+     "new": 0.36,
+     "old": 0.3,
+     "pct": 20,
+     "provider": "Groq",
+     "slug": "groq-gpt-oss-20b",
+     "type": "changed"
+    },
+    {
+     "field": "cached_input_per_1m",
+     "name": "GPT Oss 20b",
+     "new": 0.09,
+     "old": 0.0375,
+     "pct": 140,
+     "provider": "Groq",
+     "slug": "groq-gpt-oss-20b",
+     "type": "changed"
+    },
+    {
+     "field": "input_per_1m",
+     "name": "GPT Oss Safeguard 20b",
+     "new": 0.17,
+     "old": 0.075,
+     "pct": 126.67,
+     "provider": "Groq",
+     "slug": "groq-gpt-oss-safeguard-20b",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "GPT Oss Safeguard 20b",
+     "new": 0.36,
+     "old": 0.3,
+     "pct": 20,
+     "provider": "Groq",
+     "slug": "groq-gpt-oss-safeguard-20b",
+     "type": "changed"
+    },
+    {
      "field": "cached_input_per_1m",
      "name": "GPT Oss Safeguard 20b",
-     "new": 0.0375,
+     "new": 0.09,
      "old": 0.037,
-     "pct": 1.35,
+     "pct": 143.24,
      "provider": "Groq",
      "slug": "groq-gpt-oss-safeguard-20b",
      "type": "changed"
@@ -12458,9 +12508,9 @@
      "type": "removed"
     }
    ],
-   "count": 1245,
-   "date": "2026-12-04",
-   "generated_at": "2026-12-04T20:51:44.195634+00:00"
+   "count": 1250,
+   "date": "2026-12-05",
+   "generated_at": "2026-12-05T07:48:08.602191+00:00"
   },
   {
    "baseline": true,
