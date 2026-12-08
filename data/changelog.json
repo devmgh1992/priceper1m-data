@@ -1,5 +1,5 @@
 {
- "count_changes": 1250,
+ "count_changes": 1251,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -4445,6 +4445,16 @@
      "pct": null,
      "provider": "Databricks",
      "slug": "databricks-databricks-gpt-6-luna",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "System.ai.amazon Ergo 1 0",
+     "new": 0,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-system-ai-amazon-ergo-1-0",
      "type": "added"
     },
     {
@@ -12508,9 +12518,9 @@
      "type": "removed"
     }
    ],
-   "count": 1250,
-   "date": "2026-12-07",
-   "generated_at": "2026-12-07T08:14:49.181456+00:00"
+   "count": 1251,
+   "date": "2026-12-08",
+   "generated_at": "2026-12-08T02:01:21.905572+00:00"
   },
   {
    "baseline": true,

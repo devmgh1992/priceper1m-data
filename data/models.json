@@ -1,7 +1,7 @@
 {
- "count": 1831,
+ "count": 1832,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-07T08:14:49.181456+00:00",
+ "generated_at": "2026-12-08T02:01:21.905572+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -15125,6 +15125,23 @@
    "provider_slug": "databricks",
    "slug": "databricks-databricks-qwen3-embedding-0-6b",
    "url": "/model/databricks-databricks-qwen3-embedding-0-6b"
+  },
+  {
+   "cached_input_per_1m": 0,
+   "capabilities": {
+    "reasoning": true,
+    "tools": true
+   },
+   "context_window": 868928,
+   "input_per_1m": 0,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "System.ai.amazon Ergo 1 0",
+   "output_per_1m": 0,
+   "provider": "Databricks",
+   "provider_slug": "databricks",
+   "slug": "databricks-system-ai-amazon-ergo-1-0",
+   "url": "/model/databricks-system-ai-amazon-ergo-1-0"
   },
   {
    "cached_input_per_1m": null,

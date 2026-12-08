@@ -1,8 +1,8 @@
 {
  "count": 34,
  "docs": "Prices are USD per 1,000,000 tokens. min/max input price across the provider's tracked chat models.",
- "endpoints_tracked": 1831,
- "generated_at": "2026-12-07T08:14:49.181456+00:00",
+ "endpoints_tracked": 1832,
+ "generated_at": "2026-12-08T02:01:21.905572+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "providers": [
   {
@@ -65,8 +65,8 @@
    "category": "platform",
    "label": "Databricks",
    "max_input_per_1m": 29.99997,
-   "min_input_per_1m": 0.02002,
-   "models": 89,
+   "min_input_per_1m": 0,
+   "models": 90,
    "provider": "databricks"
   },
   {
