@@ -1,7 +1,7 @@
 {
- "count": 1832,
+ "count": 1853,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-08T18:28:57.607984+00:00",
+ "generated_at": "2026-12-09T11:24:48.983572+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -741,6 +741,43 @@
    "url": "/model/cohere-embed-v5-0-fast"
   },
   {
+   "cached_input_per_1m": 0.3,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 3,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Kimi K3",
+   "output_per_1m": 15,
+   "provider": "Alibaba DashScope",
+   "provider_slug": "dashscope",
+   "slug": "dashscope-kimi-k3",
+   "url": "/model/dashscope-kimi-k3"
+  },
+  {
+   "cached_input_per_1m": 0.56,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 2.8,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Glm 5.2 Fast Preview",
+   "output_per_1m": 8.8,
+   "provider": "Alibaba DashScope",
+   "provider_slug": "dashscope",
+   "slug": "dashscope-glm-5-2-fast-preview",
+   "url": "/model/dashscope-glm-5-2-fast-preview"
+  },
+  {
    "cached_input_per_1m": 0.5,
    "capabilities": {
     "prompt_caching": true,
@@ -759,6 +796,43 @@
    "url": "/model/dashscope-qwen3-7-max"
   },
   {
+   "cached_input_per_1m": 0.5,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 991808,
+   "input_per_1m": 2.5,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Qwen3.7 Max",
+   "output_per_1m": 7.5,
+   "provider": "Alibaba DashScope",
+   "provider_slug": "dashscope",
+   "slug": "dashscope-qwen3-7-max-2026-06-08",
+   "url": "/model/dashscope-qwen3-7-max-2026-06-08"
+  },
+  {
+   "cached_input_per_1m": 0.5,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true
+   },
+   "context_window": 991808,
+   "input_per_1m": 2.5,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Qwen3.7 Max",
+   "output_per_1m": 7.5,
+   "provider": "Alibaba DashScope",
+   "provider_slug": "dashscope",
+   "slug": "dashscope-qwen3-7-max-2026-05-20",
+   "url": "/model/dashscope-qwen3-7-max-2026-05-20"
+  },
+  {
    "cached_input_per_1m": 0.2,
    "capabilities": {
     "prompt_caching": true,
@@ -775,6 +849,25 @@
    "provider_slug": "dashscope",
    "slug": "dashscope-deepseek-v4-pro",
    "url": "/model/dashscope-deepseek-v4-pro"
+  },
+  {
+   "cached_input_per_1m": 0.2,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 2,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Kimi K3.1 Pro",
+   "output_per_1m": 10,
+   "provider": "Alibaba DashScope",
+   "provider_slug": "dashscope",
+   "slug": "dashscope-kimi-k3-1-pro",
+   "url": "/model/dashscope-kimi-k3-1-pro"
   },
   {
    "cached_input_per_1m": 0.25,
@@ -796,9 +889,9 @@
    "url": "/model/dashscope-qwen3-8-max"
   },
   {
-   "cached_input_per_1m": null,
+   "cached_input_per_1m": 0.32,
    "capabilities": {
-    "reasoning": true,
+    "prompt_caching": true,
     "tools": true
    },
    "context_window": 30720,
@@ -868,6 +961,42 @@
    "url": "/model/dashscope-glm-5-2"
   },
   {
+   "cached_input_per_1m": 0.28,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.4,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Glm 5.3",
+   "output_per_1m": 4.4,
+   "provider": "Alibaba DashScope",
+   "provider_slug": "dashscope",
+   "slug": "dashscope-glm-5-3",
+   "url": "/model/dashscope-glm-5-3"
+  },
+  {
+   "cached_input_per_1m": 0.132,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true
+   },
+   "context_window": 1000000,
+   "input_per_1m": 1.32,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4 Pro 0813",
+   "output_per_1m": 3.96,
+   "provider": "Alibaba DashScope",
+   "provider_slug": "dashscope",
+   "slug": "dashscope-deepseek-v4-pro-0813",
+   "url": "/model/dashscope-deepseek-v4-pro-0813"
+  },
+  {
    "cached_input_per_1m": 0.19,
    "capabilities": {
     "prompt_caching": true,
@@ -904,21 +1033,22 @@
    "url": "/model/dashscope-qwq-plus"
   },
   {
-   "cached_input_per_1m": null,
+   "cached_input_per_1m": 0.044,
    "capabilities": {
+    "prompt_caching": true,
     "reasoning": true,
     "tools": true
    },
-   "context_window": 129024,
-   "input_per_1m": 0.4,
+   "context_window": 1000000,
+   "input_per_1m": 0.44,
    "kind": "chat",
-   "max_output": 16384,
-   "name": "Qwen Plus",
-   "output_per_1m": 1.2,
+   "max_output": 393216,
+   "name": "Deepseek V4 Flash 0731",
+   "output_per_1m": 1.32,
    "provider": "Alibaba DashScope",
    "provider_slug": "dashscope",
-   "slug": "dashscope-qwen-plus",
-   "url": "/model/dashscope-qwen-plus"
+   "slug": "dashscope-deepseek-v4-flash-0731",
+   "url": "/model/dashscope-deepseek-v4-flash-0731"
   },
   {
    "cached_input_per_1m": null,
@@ -1007,6 +1137,44 @@
    "url": "/model/dashscope-qwen3-vl-235b-a22b-thinking"
   },
   {
+   "cached_input_per_1m": 0.006,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1000000,
+   "input_per_1m": 0.3,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4.1 Flash",
+   "output_per_1m": 1.2,
+   "provider": "Alibaba DashScope",
+   "provider_slug": "dashscope",
+   "slug": "dashscope-deepseek-v4-1-flash",
+   "url": "/model/dashscope-deepseek-v4-1-flash"
+  },
+  {
+   "cached_input_per_1m": 0.006,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1000000,
+   "input_per_1m": 0.3,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4.1 Flash 1017",
+   "output_per_1m": 1.2,
+   "provider": "Alibaba DashScope",
+   "provider_slug": "dashscope",
+   "slug": "dashscope-deepseek-v4-1-flash-1017",
+   "url": "/model/dashscope-deepseek-v4-1-flash-1017"
+  },
+  {
    "cached_input_per_1m": null,
    "capabilities": {
     "reasoning": true,
@@ -1040,24 +1208,6 @@
    "provider_slug": "dashscope",
    "slug": "dashscope-deepseek-v4-flash",
    "url": "/model/dashscope-deepseek-v4-flash"
-  },
-  {
-   "cached_input_per_1m": 0.04,
-   "capabilities": {
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true
-   },
-   "context_window": 1000000,
-   "input_per_1m": 0.2,
-   "kind": "chat",
-   "max_output": 393216,
-   "name": "Deepseek V4 Flash 0731",
-   "output_per_1m": 0.4,
-   "provider": "Alibaba DashScope",
-   "provider_slug": "dashscope",
-   "slug": "dashscope-deepseek-v4-flash-0731",
-   "url": "/model/dashscope-deepseek-v4-flash-0731"
   },
   {
    "cached_input_per_1m": null,
@@ -1165,6 +1315,43 @@
    "provider_slug": "dashscope",
    "slug": "dashscope-qwen3-8-omni-flash",
    "url": "/model/dashscope-qwen3-8-omni-flash"
+  },
+  {
+   "cached_input_per_1m": null,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 991808,
+   "input_per_1m": 0.1,
+   "kind": "chat",
+   "max_output": 65536,
+   "name": "Qwen3.5 Flash",
+   "output_per_1m": 0.4,
+   "provider": "Alibaba DashScope",
+   "provider_slug": "dashscope",
+   "slug": "dashscope-qwen3-5-flash",
+   "url": "/model/dashscope-qwen3-5-flash"
+  },
+  {
+   "cached_input_per_1m": null,
+   "capabilities": {
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 991808,
+   "input_per_1m": 0.1,
+   "kind": "chat",
+   "max_output": 65536,
+   "name": "Qwen3.5 Flash",
+   "output_per_1m": 0.4,
+   "provider": "Alibaba DashScope",
+   "provider_slug": "dashscope",
+   "slug": "dashscope-qwen3-5-flash-2026-02-23",
+   "url": "/model/dashscope-qwen3-5-flash-2026-02-23"
   },
   {
    "cached_input_per_1m": null,
@@ -2409,6 +2596,25 @@
    "provider_slug": "meta",
    "slug": "meta-muse-spark-1-3-contributor",
    "url": "/model/meta-muse-spark-1-3-contributor"
+  },
+  {
+   "cached_input_per_1m": 0,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0,
+   "kind": "chat",
+   "max_output": 524288,
+   "name": "Muse Ember 1.1",
+   "output_per_1m": 0,
+   "provider": "Meta",
+   "provider_slug": "meta",
+   "slug": "meta-muse-ember-1-1",
+   "url": "/model/meta-muse-ember-1-1"
   },
   {
    "cached_input_per_1m": 0.03,
@@ -6146,28 +6352,28 @@
    "input_per_1m": 5,
    "kind": "chat",
    "max_output": null,
+   "name": "GPT 5.6 Sol",
+   "output_per_1m": 30,
+   "provider": "Perplexity",
+   "provider_slug": "perplexity",
+   "slug": "perplexity-gpt-5-6-sol",
+   "url": "/model/perplexity-gpt-5-6-sol"
+  },
+  {
+   "cached_input_per_1m": 0.5,
+   "capabilities": {
+    "tools": true
+   },
+   "context_window": null,
+   "input_per_1m": 5,
+   "kind": "chat",
+   "max_output": null,
    "name": "GPT 5.5",
    "output_per_1m": 30,
    "provider": "Perplexity",
    "provider_slug": "perplexity",
    "slug": "perplexity-gpt-5-5",
    "url": "/model/perplexity-gpt-5-5"
-  },
-  {
-   "cached_input_per_1m": 0.4,
-   "capabilities": {
-    "tools": true
-   },
-   "context_window": null,
-   "input_per_1m": 4,
-   "kind": "chat",
-   "max_output": null,
-   "name": "GPT 5.6 Sol",
-   "output_per_1m": 20,
-   "provider": "Perplexity",
-   "provider_slug": "perplexity",
-   "slug": "perplexity-gpt-5-6-sol",
-   "url": "/model/perplexity-gpt-5-6-sol"
   },
   {
    "cached_input_per_1m": 0.2,
@@ -22201,6 +22407,24 @@
    "url": "/model/groq-llama-prompt-guard-2-22m"
   },
   {
+   "cached_input_per_1m": 0.3,
+   "capabilities": {
+    "prompt_caching": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 3,
+   "kind": "chat",
+   "max_output": 943718,
+   "name": "Kimi K3",
+   "output_per_1m": 15,
+   "provider": "Hyperbolic",
+   "provider_slug": "hyperbolic",
+   "slug": "hyperbolic-kimi-k3",
+   "url": "/model/hyperbolic-kimi-k3"
+  },
+  {
    "cached_input_per_1m": null,
    "capabilities": {
     "tools": true
@@ -22233,6 +22457,74 @@
    "url": "/model/hyperbolic-kimi-k2-instruct"
   },
   {
+   "cached_input_per_1m": 0.26,
+   "capabilities": {
+    "prompt_caching": true,
+    "tools": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.4,
+   "kind": "chat",
+   "max_output": 943718,
+   "name": "Glm 5.3",
+   "output_per_1m": 4.4,
+   "provider": "Hyperbolic",
+   "provider_slug": "hyperbolic",
+   "slug": "hyperbolic-glm-5-3",
+   "url": "/model/hyperbolic-glm-5-3"
+  },
+  {
+   "cached_input_per_1m": 0.1,
+   "capabilities": {
+    "prompt_caching": true,
+    "vision": true
+   },
+   "context_window": 1000000,
+   "input_per_1m": 1,
+   "kind": "chat",
+   "max_output": 64000,
+   "name": "Step 5 Preview",
+   "output_per_1m": 2.7,
+   "provider": "Hyperbolic",
+   "provider_slug": "hyperbolic",
+   "slug": "hyperbolic-step-5-preview",
+   "url": "/model/hyperbolic-step-5-preview"
+  },
+  {
+   "cached_input_per_1m": 0.042,
+   "capabilities": {
+    "prompt_caching": true,
+    "tools": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.834,
+   "kind": "chat",
+   "max_output": 64000,
+   "name": "Hy4 Preview",
+   "output_per_1m": 2.501,
+   "provider": "Hyperbolic",
+   "provider_slug": "hyperbolic",
+   "slug": "hyperbolic-hy4-preview",
+   "url": "/model/hyperbolic-hy4-preview"
+  },
+  {
+   "cached_input_per_1m": 0.1,
+   "capabilities": {
+    "prompt_caching": true,
+    "tools": true
+   },
+   "context_window": 202800,
+   "input_per_1m": 0.5,
+   "kind": "chat",
+   "max_output": 182520,
+   "name": "Nemotron 3 Ultra 550b A55b",
+   "output_per_1m": 2.2,
+   "provider": "Hyperbolic",
+   "provider_slug": "hyperbolic",
+   "slug": "hyperbolic-nemotron-3-ultra-550b-a55b",
+   "url": "/model/hyperbolic-nemotron-3-ultra-550b-a55b"
+  },
+  {
    "cached_input_per_1m": null,
    "capabilities": {
     "tools": true
@@ -22263,6 +22555,41 @@
    "provider_slug": "hyperbolic",
    "slug": "hyperbolic-deepseek-v3-0324",
    "url": "/model/hyperbolic-deepseek-v3-0324"
+  },
+  {
+   "cached_input_per_1m": 0.006,
+   "capabilities": {
+    "prompt_caching": true,
+    "tools": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.3,
+   "kind": "chat",
+   "max_output": 943718,
+   "name": "Deepseek V4.1 Flash",
+   "output_per_1m": 1.2,
+   "provider": "Hyperbolic",
+   "provider_slug": "hyperbolic",
+   "slug": "hyperbolic-deepseek-v4-1-flash",
+   "url": "/model/hyperbolic-deepseek-v4-1-flash"
+  },
+  {
+   "cached_input_per_1m": 0.06,
+   "capabilities": {
+    "prompt_caching": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 524288,
+   "input_per_1m": 0.3,
+   "kind": "chat",
+   "max_output": 512000,
+   "name": "Minimax M3",
+   "output_per_1m": 1.2,
+   "provider": "Hyperbolic",
+   "provider_slug": "hyperbolic",
+   "slug": "hyperbolic-minimax-m3",
+   "url": "/model/hyperbolic-minimax-m3"
   },
   {
    "cached_input_per_1m": null,
@@ -22311,6 +22638,43 @@
    "provider_slug": "hyperbolic",
    "slug": "hyperbolic-deepseek-v3",
    "url": "/model/hyperbolic-deepseek-v3"
+  },
+  {
+   "cached_input_per_1m": 0.03,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.15,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Glm 5.3 Flash",
+   "output_per_1m": 0.5,
+   "provider": "Hyperbolic",
+   "provider_slug": "hyperbolic",
+   "slug": "hyperbolic-glm-5-3-flash",
+   "url": "/model/hyperbolic-glm-5-3-flash"
+  },
+  {
+   "cached_input_per_1m": 0.0028,
+   "capabilities": {
+    "prompt_caching": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.14,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Mimo V2.6 Flash",
+   "output_per_1m": 0.28,
+   "provider": "Hyperbolic",
+   "provider_slug": "hyperbolic",
+   "slug": "hyperbolic-mimo-v2-6-flash",
+   "url": "/model/hyperbolic-mimo-v2-6-flash"
   },
   {
    "cached_input_per_1m": null,
@@ -22455,6 +22819,23 @@
    "provider_slug": "hyperbolic",
    "slug": "hyperbolic-meta-llama-3-1-8b-instruct",
    "url": "/model/hyperbolic-meta-llama-3-1-8b-instruct"
+  },
+  {
+   "cached_input_per_1m": 0.015,
+   "capabilities": {
+    "prompt_caching": true,
+    "tools": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.06,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Deepseek V4 Flash 0731",
+   "output_per_1m": 0.18,
+   "provider": "Hyperbolic",
+   "provider_slug": "hyperbolic",
+   "slug": "hyperbolic-deepseek-v4-flash-0731",
+   "url": "/model/hyperbolic-deepseek-v4-flash-0731"
   },
   {
    "cached_input_per_1m": null,

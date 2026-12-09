@@ -1,5 +1,5 @@
 {
- "count_changes": 1251,
+ "count_changes": 1275,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -119,12 +119,142 @@
     },
     {
      "field": null,
+     "name": "Kimi K3",
+     "new": 3,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-kimi-k3",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Glm 5.2 Fast Preview",
+     "new": 2.8,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-glm-5-2-fast-preview",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Qwen3.7 Max",
+     "new": 2.5,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-qwen3-7-max-2026-06-08",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Qwen3.7 Max",
+     "new": 2.5,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-qwen3-7-max-2026-05-20",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Kimi K3.1 Pro",
+     "new": 2,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-kimi-k3-1-pro",
+     "type": "added"
+    },
+    {
+     "field": "cached_input_per_1m",
+     "name": "Qwen Max",
+     "new": 0.32,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-qwen-max",
+     "type": "changed"
+    },
+    {
+     "field": null,
      "name": "Qwen4 Max",
      "new": 1.5,
      "old": null,
      "pct": null,
      "provider": "Alibaba DashScope",
      "slug": "dashscope-qwen4-max",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Glm 5.3",
+     "new": 1.4,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-glm-5-3",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4 Pro 0813",
+     "new": 1.32,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-deepseek-v4-pro-0813",
+     "type": "added"
+    },
+    {
+     "field": "input_per_1m",
+     "name": "Deepseek V4 Flash 0731",
+     "new": 0.44,
+     "old": 0.2,
+     "pct": 120,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-deepseek-v4-flash-0731",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "Deepseek V4 Flash 0731",
+     "new": 1.32,
+     "old": 0.4,
+     "pct": 230,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-deepseek-v4-flash-0731",
+     "type": "changed"
+    },
+    {
+     "field": "cached_input_per_1m",
+     "name": "Deepseek V4 Flash 0731",
+     "new": 0.044,
+     "old": 0.04,
+     "pct": 10,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-deepseek-v4-flash-0731",
+     "type": "changed"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4.1 Flash",
+     "new": 0.3,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-deepseek-v4-1-flash",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4.1 Flash 1017",
+     "new": 0.3,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-deepseek-v4-1-flash-1017",
      "type": "added"
     },
     {
@@ -145,6 +275,26 @@
      "pct": null,
      "provider": "Alibaba DashScope",
      "slug": "dashscope-qwen3-8-omni-flash",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Qwen3.5 Flash",
+     "new": 0.1,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-qwen3-5-flash",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Qwen3.5 Flash",
+     "new": 0.1,
+     "old": null,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-qwen3-5-flash-2026-02-23",
      "type": "added"
     },
     {
@@ -565,6 +715,16 @@
      "pct": null,
      "provider": "Meta",
      "slug": "meta-muse-ember-1-0",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Muse Ember 1.1",
+     "new": 0,
+     "old": null,
+     "pct": null,
+     "provider": "Meta",
+     "slug": "meta-muse-ember-1-1",
      "type": "added"
     },
     {
@@ -1356,36 +1516,6 @@
      "provider": "Perplexity",
      "slug": "perplexity-gpt-6-2-astra",
      "type": "added"
-    },
-    {
-     "field": "input_per_1m",
-     "name": "GPT 5.6 Sol",
-     "new": 4,
-     "old": 5,
-     "pct": -20,
-     "provider": "Perplexity",
-     "slug": "perplexity-gpt-5-6-sol",
-     "type": "changed"
-    },
-    {
-     "field": "output_per_1m",
-     "name": "GPT 5.6 Sol",
-     "new": 20,
-     "old": 30,
-     "pct": -33.33,
-     "provider": "Perplexity",
-     "slug": "perplexity-gpt-5-6-sol",
-     "type": "changed"
-    },
-    {
-     "field": "cached_input_per_1m",
-     "name": "GPT 5.6 Sol",
-     "new": 0.4,
-     "old": 0.5,
-     "pct": -20,
-     "provider": "Perplexity",
-     "slug": "perplexity-gpt-5-6-sol",
-     "type": "changed"
     },
     {
      "field": null,
@@ -6119,6 +6249,106 @@
     },
     {
      "field": null,
+     "name": "Kimi K3",
+     "new": 3,
+     "old": null,
+     "pct": null,
+     "provider": "Hyperbolic",
+     "slug": "hyperbolic-kimi-k3",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Glm 5.3",
+     "new": 1.4,
+     "old": null,
+     "pct": null,
+     "provider": "Hyperbolic",
+     "slug": "hyperbolic-glm-5-3",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Step 5 Preview",
+     "new": 1,
+     "old": null,
+     "pct": null,
+     "provider": "Hyperbolic",
+     "slug": "hyperbolic-step-5-preview",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Hy4 Preview",
+     "new": 0.834,
+     "old": null,
+     "pct": null,
+     "provider": "Hyperbolic",
+     "slug": "hyperbolic-hy4-preview",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Nemotron 3 Ultra 550b A55b",
+     "new": 0.5,
+     "old": null,
+     "pct": null,
+     "provider": "Hyperbolic",
+     "slug": "hyperbolic-nemotron-3-ultra-550b-a55b",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4.1 Flash",
+     "new": 0.3,
+     "old": null,
+     "pct": null,
+     "provider": "Hyperbolic",
+     "slug": "hyperbolic-deepseek-v4-1-flash",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Minimax M3",
+     "new": 0.3,
+     "old": null,
+     "pct": null,
+     "provider": "Hyperbolic",
+     "slug": "hyperbolic-minimax-m3",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Glm 5.3 Flash",
+     "new": 0.15,
+     "old": null,
+     "pct": null,
+     "provider": "Hyperbolic",
+     "slug": "hyperbolic-glm-5-3-flash",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Mimo V2.6 Flash",
+     "new": 0.14,
+     "old": null,
+     "pct": null,
+     "provider": "Hyperbolic",
+     "slug": "hyperbolic-mimo-v2-6-flash",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4 Flash 0731",
+     "new": 0.06,
+     "old": null,
+     "pct": null,
+     "provider": "Hyperbolic",
+     "slug": "hyperbolic-deepseek-v4-flash-0731",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Jina Embeddings V3",
      "new": 0.05,
      "old": null,
@@ -8285,6 +8515,16 @@
      "pct": null,
      "provider": "Cohere",
      "slug": "cohere-embed-multilingual-v2-0",
+     "type": "removed"
+    },
+    {
+     "field": null,
+     "name": "Qwen Plus",
+     "new": null,
+     "old": 0.4,
+     "pct": null,
+     "provider": "Alibaba DashScope",
+     "slug": "dashscope-qwen-plus",
      "type": "removed"
     },
     {
@@ -12518,9 +12758,9 @@
      "type": "removed"
     }
    ],
-   "count": 1251,
-   "date": "2026-12-08",
-   "generated_at": "2026-12-08T18:28:57.607984+00:00"
+   "count": 1275,
+   "date": "2026-12-09",
+   "generated_at": "2026-12-09T11:24:48.983572+00:00"
   },
   {
    "baseline": true,
