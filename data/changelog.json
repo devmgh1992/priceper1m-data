@@ -4189,6 +4189,16 @@
     },
     {
      "field": null,
+     "name": "Databricks Kimi K3 1 Pro Fast",
+     "new": 3.99994,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-databricks-kimi-k3-1-pro-fast",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "System.ai.gemini 4 Neon",
      "new": 3.74997,
      "old": null,
@@ -4365,16 +4375,6 @@
      "pct": null,
      "provider": "Databricks",
      "slug": "databricks-system-ai-gpt-6-2-sol",
-     "type": "added"
-    },
-    {
-     "field": null,
-     "name": "Databricks Kimi K3 1 Pro Fast",
-     "new": 1.99997,
-     "old": null,
-     "pct": null,
-     "provider": "Databricks",
-     "slug": "databricks-databricks-kimi-k3-1-pro-fast",
      "type": "added"
     },
     {
@@ -12980,7 +12980,7 @@
    ],
    "count": 1297,
    "date": "2026-12-10",
-   "generated_at": "2026-12-10T03:03:42.547180+00:00"
+   "generated_at": "2026-12-10T22:46:58.278829+00:00"
   },
   {
    "baseline": true,

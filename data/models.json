@@ -1,7 +1,7 @@
 {
  "count": 1872,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-10T03:03:42.547180+00:00",
+ "generated_at": "2026-12-10T22:46:58.278829+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -14120,6 +14120,25 @@
    "url": "/model/databricks-databricks-claude-opus-5-5"
   },
   {
+   "cached_input_per_1m": 0.39998,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 3.99994,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Databricks Kimi K3 1 Pro Fast",
+   "output_per_1m": 19.99998,
+   "provider": "Databricks",
+   "provider_slug": "databricks",
+   "slug": "databricks-databricks-kimi-k3-1-pro-fast",
+   "url": "/model/databricks-databricks-kimi-k3-1-pro-fast"
+  },
+  {
    "cached_input_per_1m": 0.18753,
    "capabilities": {
     "audio": true,
@@ -14490,25 +14509,6 @@
    "provider_slug": "databricks",
    "slug": "databricks-system-ai-gpt-6-2-sol",
    "url": "/model/databricks-system-ai-gpt-6-2-sol"
-  },
-  {
-   "cached_input_per_1m": 0.19999,
-   "capabilities": {
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true,
-    "vision": true
-   },
-   "context_window": 1048576,
-   "input_per_1m": 1.99997,
-   "kind": "chat",
-   "max_output": 1048576,
-   "name": "Databricks Kimi K3 1 Pro Fast",
-   "output_per_1m": 9.99999,
-   "provider": "Databricks",
-   "provider_slug": "databricks",
-   "slug": "databricks-databricks-kimi-k3-1-pro-fast",
-   "url": "/model/databricks-databricks-kimi-k3-1-pro-fast"
   },
   {
    "cached_input_per_1m": 0.18753,
