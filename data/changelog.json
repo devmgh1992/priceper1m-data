@@ -1,5 +1,5 @@
 {
- "count_changes": 1275,
+ "count_changes": 1297,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -4399,6 +4399,16 @@
     },
     {
      "field": null,
+     "name": "Databricks Glm 5 4",
+     "new": 1.4,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-databricks-glm-5-4",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Databricks GPT 6 1 Terra",
      "new": 1.00002,
      "old": null,
@@ -5539,6 +5549,16 @@
     },
     {
      "field": null,
+     "name": "Kimi K3 Us Spot",
+     "new": 2.25,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-kimi-k3-us-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Glm 5p3 Us",
      "new": 2.1,
      "old": null,
@@ -5618,6 +5638,16 @@
      "type": "added"
     },
     {
+     "field": null,
+     "name": "Ember 1 Spot",
+     "new": 1.5,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-ember-1-spot",
+     "type": "added"
+    },
+    {
      "field": "context_window",
      "name": "Glm 5p1",
      "new": 202752,
@@ -5645,6 +5675,16 @@
      "pct": null,
      "provider": "Fireworks AI",
      "slug": "fireworks-ai-muse-spark-open",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Kimi K3p1 Pro Us Spot",
+     "new": 1.25,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-kimi-k3p1-pro-us-spot",
      "type": "added"
     },
     {
@@ -5698,6 +5738,16 @@
      "type": "added"
     },
     {
+     "field": null,
+     "name": "Glm 5p3 Us Spot",
+     "new": 1.05,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-glm-5p3-us-spot",
+     "type": "added"
+    },
+    {
      "field": "max_output",
      "name": "Inkling",
      "new": 1048576,
@@ -5706,6 +5756,16 @@
      "provider": "Fireworks AI",
      "slug": "fireworks-ai-inkling",
      "type": "changed"
+    },
+    {
+     "field": null,
+     "name": "Kimi K3p1 Pro Spot",
+     "new": 1,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-kimi-k3p1-pro-spot",
+     "type": "added"
     },
     {
      "field": "context_window",
@@ -5739,6 +5799,16 @@
     },
     {
      "field": null,
+     "name": "Qwen4 Max Spot",
+     "new": 0.75,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-qwen4-max-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Glm 5p3 Spot",
      "new": 0.7,
      "old": null,
@@ -5755,6 +5825,16 @@
      "pct": null,
      "provider": "Fireworks AI",
      "slug": "fireworks-ai-glm-5p3-flex",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Muse Spark Open Spot",
+     "new": 0.625,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-muse-spark-open-spot",
      "type": "added"
     },
     {
@@ -5815,6 +5895,16 @@
      "pct": null,
      "provider": "Fireworks AI",
      "slug": "fireworks-ai-deepseek-v4p1-flash-1017-us",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Glm 5p3 Flex Spot",
+     "new": 0.35,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-glm-5p3-flex-spot",
      "type": "added"
     },
     {
@@ -5909,12 +5999,42 @@
     },
     {
      "field": null,
+     "name": "Nemotron 3 Ultra Nvfp4 Spot",
+     "new": 0.3,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-nemotron-3-ultra-nvfp4-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Glm 5p3 Flash Us",
      "new": 0.225,
      "old": null,
      "pct": null,
      "provider": "Fireworks AI",
      "slug": "fireworks-ai-glm-5p3-flash-us",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4p1 Flash Us Spot",
+     "new": 0.225,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-deepseek-v4p1-flash-us-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4p1 Flash 1017 Us Spot",
+     "new": 0.225,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-deepseek-v4p1-flash-1017-us-spot",
      "type": "added"
     },
     {
@@ -6058,6 +6178,16 @@
      "type": "added"
     },
     {
+     "field": null,
+     "name": "Glm 5p3 Flash Us Spot",
+     "new": 0.1125,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-glm-5p3-flash-us-spot",
+     "type": "added"
+    },
+    {
      "field": "context_window",
      "name": "Llama V3p1 8b Instruct",
      "new": 131072,
@@ -6129,6 +6259,36 @@
     },
     {
      "field": null,
+     "name": "Glm 5p3 Flash Spot",
+     "new": 0.075,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-glm-5p3-flash-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4p1 Flash 1017 Flex Spot",
+     "new": 0.075,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-deepseek-v4p1-flash-1017-flex-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Inkling 2 Mini Spot",
+     "new": 0.075,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-inkling-2-mini-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Spot Deepseek V4 Flash",
      "new": 0.07,
      "old": null,
@@ -6145,6 +6305,36 @@
      "pct": null,
      "provider": "Fireworks AI",
      "slug": "fireworks-ai-hy4-flash",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Glm 5p3 Flash Flex Spot",
+     "new": 0.0375,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-glm-5p3-flash-flex-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Hy4 Flash Spot",
+     "new": 0.035,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-hy4-flash-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Nemotron Lightning 3p5 30b A3b Spot",
+     "new": 0.025,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-nemotron-lightning-3p5-30b-a3b-spot",
      "type": "added"
     },
     {
@@ -7505,6 +7695,36 @@
      "pct": null,
      "provider": "Together AI",
      "slug": "together-ai-deepseek-v4-pro-0813",
+     "type": "changed"
+    },
+    {
+     "field": "input_per_1m",
+     "name": "GLM 5.3",
+     "new": 1.26,
+     "old": 1.4,
+     "pct": -10,
+     "provider": "Together AI",
+     "slug": "together-ai-glm-5-3",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "GLM 5.3",
+     "new": 3.96,
+     "old": 4.4,
+     "pct": -10,
+     "provider": "Together AI",
+     "slug": "together-ai-glm-5-3",
+     "type": "changed"
+    },
+    {
+     "field": "cached_input_per_1m",
+     "name": "GLM 5.3",
+     "new": 0.234,
+     "old": 0.26,
+     "pct": -10,
+     "provider": "Together AI",
+     "slug": "together-ai-glm-5-3",
      "type": "changed"
     },
     {
@@ -12758,9 +12978,9 @@
      "type": "removed"
     }
    ],
-   "count": 1275,
-   "date": "2026-12-09",
-   "generated_at": "2026-12-09T11:24:48.983572+00:00"
+   "count": 1297,
+   "date": "2026-12-10",
+   "generated_at": "2026-12-10T03:03:42.547180+00:00"
   },
   {
    "baseline": true,

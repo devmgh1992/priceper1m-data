@@ -1,7 +1,7 @@
 {
- "count": 1853,
+ "count": 1872,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-09T11:24:48.983572+00:00",
+ "generated_at": "2026-12-10T03:03:42.547180+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -14635,6 +14635,25 @@
    "url": "/model/databricks-databricks-glm-5-3"
   },
   {
+   "cached_input_per_1m": 0.25998,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.4,
+   "kind": "chat",
+   "max_output": 262144,
+   "name": "Databricks Glm 5 4",
+   "output_per_1m": 4.39999,
+   "provider": "Databricks",
+   "provider_slug": "databricks",
+   "slug": "databricks-databricks-glm-5-4",
+   "url": "/model/databricks-databricks-glm-5-4"
+  },
+  {
    "cached_input_per_1m": 0.13202,
    "capabilities": {
     "prompt_caching": true,
@@ -17945,6 +17964,24 @@
    "url": "/model/fireworks-ai-kimi-k3p1-pro-us"
   },
   {
+   "cached_input_per_1m": 0.225,
+   "capabilities": {
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 2.25,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Kimi K3 Us Spot",
+   "output_per_1m": 11.25,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-kimi-k3-us-spot",
+   "url": "/model/fireworks-ai-kimi-k3-us-spot"
+  },
+  {
    "cached_input_per_1m": 0.21,
    "capabilities": {
     "reasoning": true,
@@ -18178,6 +18215,25 @@
    "url": "/model/fireworks-ai-qwen4-max"
   },
   {
+   "cached_input_per_1m": 0.15,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.5,
+   "kind": "chat",
+   "max_output": null,
+   "name": "Ember 1 Spot",
+   "output_per_1m": 7.5,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-ember-1-spot",
+   "url": "/model/fireworks-ai-ember-1-spot"
+  },
+  {
    "cached_input_per_1m": 0.26,
    "capabilities": {
     "reasoning": true,
@@ -18279,6 +18335,25 @@
    "provider_slug": "fireworks_ai",
    "slug": "fireworks-ai-muse-spark-open",
    "url": "/model/fireworks-ai-muse-spark-open"
+  },
+  {
+   "cached_input_per_1m": 0.125,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.25,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Kimi K3p1 Pro Us Spot",
+   "output_per_1m": 6.25,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-kimi-k3p1-pro-us-spot",
+   "url": "/model/fireworks-ai-kimi-k3p1-pro-us-spot"
   },
   {
    "cached_input_per_1m": null,
@@ -18475,6 +18550,23 @@
    "url": "/model/fireworks-ai-deepseek-v4p1-flash-1017-ultrafast"
   },
   {
+   "cached_input_per_1m": 0.195,
+   "capabilities": {
+    "reasoning": true,
+    "tools": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.05,
+   "kind": "chat",
+   "max_output": 128000,
+   "name": "Glm 5p3 Us Spot",
+   "output_per_1m": 3.3,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-glm-5p3-us-spot",
+   "url": "/model/fireworks-ai-glm-5p3-us-spot"
+  },
+  {
    "cached_input_per_1m": 0.17,
    "capabilities": {
     "tools": true,
@@ -18490,6 +18582,25 @@
    "provider_slug": "fireworks_ai",
    "slug": "fireworks-ai-inkling",
    "url": "/model/fireworks-ai-inkling"
+  },
+  {
+   "cached_input_per_1m": 0.1,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Kimi K3p1 Pro Spot",
+   "output_per_1m": 5,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-kimi-k3p1-pro-spot",
+   "url": "/model/fireworks-ai-kimi-k3p1-pro-spot"
   },
   {
    "cached_input_per_1m": 0.16,
@@ -19430,6 +19541,25 @@
    "url": "/model/fireworks-ai-yi-34b-chat"
   },
   {
+   "cached_input_per_1m": 0.0375,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 262144,
+   "input_per_1m": 0.75,
+   "kind": "chat",
+   "max_output": null,
+   "name": "Qwen4 Max Spot",
+   "output_per_1m": 2.25,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-qwen4-max-spot",
+   "url": "/model/fireworks-ai-qwen4-max-spot"
+  },
+  {
    "cached_input_per_1m": 0.13,
    "capabilities": {
     "prompt_caching": true,
@@ -19464,6 +19594,24 @@
    "provider_slug": "fireworks_ai",
    "slug": "fireworks-ai-glm-5p3-flex",
    "url": "/model/fireworks-ai-glm-5p3-flex"
+  },
+  {
+   "cached_input_per_1m": 0.075,
+   "capabilities": {
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.625,
+   "kind": "chat",
+   "max_output": null,
+   "name": "Muse Spark Open Spot",
+   "output_per_1m": 2.125,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-muse-spark-open-spot",
+   "url": "/model/fireworks-ai-muse-spark-open-spot"
   },
   {
    "cached_input_per_1m": 0.3,
@@ -19905,6 +20053,24 @@
    "url": "/model/fireworks-ai-muse-glimmer-30b"
   },
   {
+   "cached_input_per_1m": 0.065,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.35,
+   "kind": "chat",
+   "max_output": 128000,
+   "name": "Glm 5p3 Flex Spot",
+   "output_per_1m": 1.1,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-glm-5p3-flex-spot",
+   "url": "/model/fireworks-ai-glm-5p3-flex-spot"
+  },
+  {
    "cached_input_per_1m": 0.03,
    "capabilities": {
     "tools": true
@@ -20047,6 +20213,23 @@
    "url": "/model/fireworks-ai-inkling-2-small"
   },
   {
+   "cached_input_per_1m": 0.06,
+   "capabilities": {
+    "reasoning": true,
+    "tools": true
+   },
+   "context_window": 262144,
+   "input_per_1m": 0.3,
+   "kind": "chat",
+   "max_output": 32768,
+   "name": "Nemotron 3 Ultra Nvfp4 Spot",
+   "output_per_1m": 1.2,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-nemotron-3-ultra-nvfp4-spot",
+   "url": "/model/fireworks-ai-nemotron-3-ultra-nvfp4-spot"
+  },
+  {
    "cached_input_per_1m": 0.045,
    "capabilities": {
     "tools": true,
@@ -20062,6 +20245,44 @@
    "provider_slug": "fireworks_ai",
    "slug": "fireworks-ai-glm-5p3-flash-us",
    "url": "/model/fireworks-ai-glm-5p3-flash-us"
+  },
+  {
+   "cached_input_per_1m": 0.0045,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.225,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4p1 Flash Us Spot",
+   "output_per_1m": 0.9,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-deepseek-v4p1-flash-us-spot",
+   "url": "/model/fireworks-ai-deepseek-v4p1-flash-us-spot"
+  },
+  {
+   "cached_input_per_1m": 0.0045,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.225,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4p1 Flash 1017 Us Spot",
+   "output_per_1m": 0.9,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-deepseek-v4p1-flash-1017-us-spot",
+   "url": "/model/fireworks-ai-deepseek-v4p1-flash-1017-us-spot"
   },
   {
    "cached_input_per_1m": null,
@@ -21616,6 +21837,23 @@
    "url": "/model/fireworks-ai-deepseek-v4-flash"
   },
   {
+   "cached_input_per_1m": 0.0225,
+   "capabilities": {
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.1125,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Glm 5p3 Flash Us Spot",
+   "output_per_1m": 0.375,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-glm-5p3-flash-us-spot",
+   "url": "/model/fireworks-ai-glm-5p3-flash-us-spot"
+  },
+  {
    "cached_input_per_1m": null,
    "capabilities": {},
    "context_window": 131072,
@@ -22194,6 +22432,62 @@
    "url": "/model/fireworks-ai-glm-5p3-flash-flex"
   },
   {
+   "cached_input_per_1m": 0.015,
+   "capabilities": {
+    "prompt_caching": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.075,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Glm 5p3 Flash Spot",
+   "output_per_1m": 0.25,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-glm-5p3-flash-spot",
+   "url": "/model/fireworks-ai-glm-5p3-flash-spot"
+  },
+  {
+   "cached_input_per_1m": 0.0015,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.075,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4p1 Flash 1017 Flex Spot",
+   "output_per_1m": 0.3,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-deepseek-v4p1-flash-1017-flex-spot",
+   "url": "/model/fireworks-ai-deepseek-v4p1-flash-1017-flex-spot"
+  },
+  {
+   "cached_input_per_1m": 0.0075,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.075,
+   "kind": "chat",
+   "max_output": null,
+   "name": "Inkling 2 Mini Spot",
+   "output_per_1m": 0.25,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-inkling-2-mini-spot",
+   "url": "/model/fireworks-ai-inkling-2-mini-spot"
+  },
+  {
    "cached_input_per_1m": 0.035,
    "capabilities": {
     "reasoning": true,
@@ -22263,6 +22557,60 @@
    "provider_slug": "fireworks_ai",
    "slug": "fireworks-ai-nemotron-lightning-3p5-30b-a3b",
    "url": "/model/fireworks-ai-nemotron-lightning-3p5-30b-a3b"
+  },
+  {
+   "cached_input_per_1m": 0.0075,
+   "capabilities": {
+    "prompt_caching": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.0375,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Glm 5p3 Flash Flex Spot",
+   "output_per_1m": 0.125,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-glm-5p3-flash-flex-spot",
+   "url": "/model/fireworks-ai-glm-5p3-flash-flex-spot"
+  },
+  {
+   "cached_input_per_1m": 0.0015,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 524288,
+   "input_per_1m": 0.035,
+   "kind": "chat",
+   "max_output": null,
+   "name": "Hy4 Flash Spot",
+   "output_per_1m": 0.1405,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-hy4-flash-spot",
+   "url": "/model/fireworks-ai-hy4-flash-spot"
+  },
+  {
+   "cached_input_per_1m": 0.005,
+   "capabilities": {
+    "reasoning": true,
+    "tools": true
+   },
+   "context_window": 262144,
+   "input_per_1m": 0.025,
+   "kind": "chat",
+   "max_output": 32768,
+   "name": "Nemotron Lightning 3p5 30b A3b Spot",
+   "output_per_1m": 0.1,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-nemotron-lightning-3p5-30b-a3b-spot",
+   "url": "/model/fireworks-ai-nemotron-lightning-3p5-30b-a3b-spot"
   },
   {
    "cached_input_per_1m": null,
@@ -28656,24 +29004,6 @@
   },
   {
    "cached_input_per_1m": 0.26,
-   "capabilities": {
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true
-   },
-   "context_window": 1048575,
-   "input_per_1m": 1.4,
-   "kind": "chat",
-   "max_output": 128000,
-   "name": "GLM 5.3",
-   "output_per_1m": 4.4,
-   "provider": "Together AI",
-   "provider_slug": "together_ai",
-   "slug": "together-ai-glm-5-3",
-   "url": "/model/together-ai-glm-5-3"
-  },
-  {
-   "cached_input_per_1m": 0.26,
    "capabilities": {},
    "context_window": 202752,
    "input_per_1m": 1.4,
@@ -28702,6 +29032,24 @@
    "provider_slug": "together_ai",
    "slug": "together-ai-deepseek-v4-pro-0813",
    "url": "/model/together-ai-deepseek-v4-pro-0813"
+  },
+  {
+   "cached_input_per_1m": 0.234,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true
+   },
+   "context_window": 1048575,
+   "input_per_1m": 1.26,
+   "kind": "chat",
+   "max_output": 128000,
+   "name": "GLM 5.3",
+   "output_per_1m": 3.96,
+   "provider": "Together AI",
+   "provider_slug": "together_ai",
+   "slug": "together-ai-glm-5-3",
+   "url": "/model/together-ai-glm-5-3"
   },
   {
    "cached_input_per_1m": null,

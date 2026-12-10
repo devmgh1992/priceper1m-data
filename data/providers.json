@@ -1,8 +1,8 @@
 {
  "count": 34,
  "docs": "Prices are USD per 1,000,000 tokens. min/max input price across the provider's tracked chat models.",
- "endpoints_tracked": 1853,
- "generated_at": "2026-12-09T11:24:48.983572+00:00",
+ "endpoints_tracked": 1872,
+ "generated_at": "2026-12-10T03:03:42.547180+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "providers": [
   {
@@ -10,7 +10,7 @@
    "label": "Fireworks AI",
    "max_input_per_1m": 5,
    "min_input_per_1m": 0,
-   "models": 305,
+   "models": 323,
    "provider": "fireworks_ai"
   },
   {
@@ -54,20 +54,20 @@
    "provider": "azure"
   },
   {
+   "category": "platform",
+   "label": "Databricks",
+   "max_input_per_1m": 29.99997,
+   "min_input_per_1m": 0,
+   "models": 91,
+   "provider": "databricks"
+  },
+  {
    "category": "first-party",
    "label": "Perplexity",
    "max_input_per_1m": 10,
    "min_input_per_1m": 0,
    "models": 90,
    "provider": "perplexity"
-  },
-  {
-   "category": "platform",
-   "label": "Databricks",
-   "max_input_per_1m": 29.99997,
-   "min_input_per_1m": 0,
-   "models": 90,
-   "provider": "databricks"
   },
   {
    "category": "platform",
