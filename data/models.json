@@ -1,7 +1,7 @@
 {
- "count": 1872,
+ "count": 1873,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-10T22:46:58.278829+00:00",
+ "generated_at": "2026-12-11T15:08:31.525290+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -29752,6 +29752,25 @@
    "provider_slug": "together_ai",
    "slug": "together-ai-ripple-65b-preview",
    "url": "/model/together-ai-ripple-65b-preview"
+  },
+  {
+   "cached_input_per_1m": 0.004,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.2,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "DeepSeek V4.1 Flash 1017 Spot",
+   "output_per_1m": 0.8,
+   "provider": "Together AI",
+   "provider_slug": "together_ai",
+   "slug": "together-ai-deepseek-v4-1-flash-1017-spot",
+   "url": "/model/together-ai-deepseek-v4-1-flash-1017-spot"
   },
   {
    "cached_input_per_1m": null,

@@ -1,5 +1,5 @@
 {
- "count_changes": 1297,
+ "count_changes": 1298,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -8138,6 +8138,16 @@
      "type": "added"
     },
     {
+     "field": null,
+     "name": "DeepSeek V4.1 Flash 1017 Spot",
+     "new": 0.2,
+     "old": null,
+     "pct": null,
+     "provider": "Together AI",
+     "slug": "together-ai-deepseek-v4-1-flash-1017-spot",
+     "type": "added"
+    },
+    {
      "field": "max_output",
      "name": "Qwen3 VL 8B Instruct",
      "new": 262144,
@@ -12978,9 +12988,9 @@
      "type": "removed"
     }
    ],
-   "count": 1297,
-   "date": "2026-12-10",
-   "generated_at": "2026-12-10T22:46:58.278829+00:00"
+   "count": 1298,
+   "date": "2026-12-11",
+   "generated_at": "2026-12-11T15:08:31.525290+00:00"
   },
   {
    "baseline": true,
