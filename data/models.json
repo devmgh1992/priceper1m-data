@@ -1,7 +1,7 @@
 {
- "count": 1873,
+ "count": 1874,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-11T15:08:31.525290+00:00",
+ "generated_at": "2026-12-12T09:36:08.657868+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -4501,6 +4501,26 @@
    "provider_slug": "openai",
    "slug": "openai-gpt-6-astra-healthcare",
    "url": "/model/openai-gpt-6-astra-healthcare"
+  },
+  {
+   "cached_input_per_1m": 0.4,
+   "capabilities": {
+    "audio": true,
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 922000,
+   "input_per_1m": 8,
+   "kind": "chat",
+   "max_output": 128000,
+   "name": "GPT 6.3 Astra",
+   "output_per_1m": 40,
+   "provider": "OpenAI",
+   "provider_slug": "openai",
+   "slug": "openai-gpt-6-3-astra",
+   "url": "/model/openai-gpt-6-3-astra"
   },
   {
    "cached_input_per_1m": 0.4,

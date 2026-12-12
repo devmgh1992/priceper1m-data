@@ -1,5 +1,5 @@
 {
- "count_changes": 1298,
+ "count_changes": 1299,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -1165,6 +1165,16 @@
      "pct": null,
      "provider": "OpenAI",
      "slug": "openai-gpt-6-astra-healthcare",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "GPT 6.3 Astra",
+     "new": 8,
+     "old": null,
+     "pct": null,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-6-3-astra",
      "type": "added"
     },
     {
@@ -12988,9 +12998,9 @@
      "type": "removed"
     }
    ],
-   "count": 1298,
-   "date": "2026-12-11",
-   "generated_at": "2026-12-11T15:08:31.525290+00:00"
+   "count": 1299,
+   "date": "2026-12-12",
+   "generated_at": "2026-12-12T09:36:08.657868+00:00"
   },
   {
    "baseline": true,

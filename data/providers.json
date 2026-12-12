@@ -1,8 +1,8 @@
 {
  "count": 34,
  "docs": "Prices are USD per 1,000,000 tokens. min/max input price across the provider's tracked chat models.",
- "endpoints_tracked": 1873,
- "generated_at": "2026-12-11T15:08:31.525290+00:00",
+ "endpoints_tracked": 1874,
+ "generated_at": "2026-12-12T09:36:08.657868+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "providers": [
   {
@@ -42,7 +42,7 @@
    "label": "OpenAI",
    "max_input_per_1m": 150,
    "min_input_per_1m": 0.02,
-   "models": 124,
+   "models": 125,
    "provider": "openai"
   },
   {
