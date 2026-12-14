@@ -1,5 +1,5 @@
-last sync: 2026-12-13T22:12:35Z
+last sync: 2026-12-14T14:51:36Z
 models: 1874
 providers: 34
 changelog runs: 2 (1299 diffs)
-source generated_at: 2026-12-13T21:39:24.063110+00:00
+source generated_at: 2026-12-14T14:08:07.836559+00:00
