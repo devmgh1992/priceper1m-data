@@ -1,5 +1,5 @@
 {
- "count_changes": 1313,
+ "count_changes": 1317,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -730,7 +730,7 @@
     {
      "field": null,
      "name": "Muse Ember 1.1",
-     "new": 0,
+     "new": 0.07,
      "old": null,
      "pct": null,
      "provider": "Meta",
@@ -2975,6 +2975,16 @@
      "pct": null,
      "provider": "Baseten",
      "slug": "baseten-deepseek-v4-1-flash-1017-fast",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "DeepSeek V4.1 Flash 1214 Fast",
+     "new": 0.6,
+     "old": null,
+     "pct": null,
+     "provider": "Baseten",
+     "slug": "baseten-deepseek-v4-1-flash-1214-fast",
      "type": "added"
     },
     {
@@ -8249,6 +8259,16 @@
     },
     {
      "field": null,
+     "name": "DeepSeek V4.1 Flash 1214",
+     "new": 0.24,
+     "old": null,
+     "pct": null,
+     "provider": "Together AI",
+     "slug": "together-ai-deepseek-v4-1-flash-1214",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Meta Llama 3.1 8B",
      "new": 0.2,
      "old": null,
@@ -8475,6 +8495,16 @@
      "pct": null,
      "provider": "Together AI",
      "slug": "together-ai-llama-3-2-3b-instruct",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "DeepSeek V4.1 Flash 1214 Spot",
+     "new": 0.06,
+     "old": null,
+     "pct": null,
+     "provider": "Together AI",
+     "slug": "together-ai-deepseek-v4-1-flash-1214-spot",
      "type": "added"
     },
     {
@@ -8745,6 +8775,16 @@
      "pct": null,
      "provider": "Google Vertex AI",
      "slug": "vertex-ai-gemini-2-0-flash-lite",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Muse Ember 1.1",
+     "new": 0.07,
+     "old": null,
+     "pct": null,
+     "provider": "Google Vertex AI",
+     "slug": "vertex-ai-muse-ember-1-1",
      "type": "added"
     },
     {
@@ -13138,9 +13178,9 @@
      "type": "removed"
     }
    ],
-   "count": 1313,
+   "count": 1317,
    "date": "2026-12-16",
-   "generated_at": "2026-12-16T08:35:02.172883+00:00"
+   "generated_at": "2026-12-16T21:04:49.415225+00:00"
   },
   {
    "baseline": true,

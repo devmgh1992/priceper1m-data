@@ -1,7 +1,7 @@
 {
- "count": 1888,
+ "count": 1892,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-16T08:35:02.172883+00:00",
+ "generated_at": "2026-12-16T21:04:49.415225+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -2614,7 +2614,7 @@
    "url": "/model/meta-muse-spark-1-3-contributor"
   },
   {
-   "cached_input_per_1m": 0,
+   "cached_input_per_1m": 0.002,
    "capabilities": {
     "prompt_caching": true,
     "reasoning": true,
@@ -2622,11 +2622,11 @@
     "vision": true
    },
    "context_window": 1048576,
-   "input_per_1m": 0,
+   "input_per_1m": 0.07,
    "kind": "chat",
    "max_output": 524288,
    "name": "Muse Ember 1.1",
-   "output_per_1m": 0,
+   "output_per_1m": 0.35,
    "provider": "Meta",
    "provider_slug": "meta",
    "slug": "meta-muse-ember-1-1",
@@ -10875,6 +10875,25 @@
    "url": "/model/baseten-deepseek-v4-1-flash-1017-fast"
   },
   {
+   "cached_input_per_1m": 0.014,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.6,
+   "kind": "chat",
+   "max_output": 262144,
+   "name": "DeepSeek V4.1 Flash 1214 Fast",
+   "output_per_1m": 2.4,
+   "provider": "Baseten",
+   "provider_slug": "baseten",
+   "slug": "baseten-deepseek-v4-1-flash-1214-fast",
+   "url": "/model/baseten-deepseek-v4-1-flash-1214-fast"
+  },
+  {
    "cached_input_per_1m": null,
    "capabilities": {},
    "context_window": null,
@@ -14684,8 +14703,10 @@
   {
    "cached_input_per_1m": 0.09373,
    "capabilities": {
+    "audio": true,
     "prompt_caching": true,
-    "reasoning": true
+    "reasoning": true,
+    "vision": true
    },
    "context_window": 1048576,
    "input_per_1m": 1.87502,
@@ -29951,6 +29972,25 @@
    "url": "/model/together-ai-inkling-2-small"
   },
   {
+   "cached_input_per_1m": 0.0048,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.24,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "DeepSeek V4.1 Flash 1214",
+   "output_per_1m": 0.96,
+   "provider": "Together AI",
+   "provider_slug": "together_ai",
+   "slug": "together-ai-deepseek-v4-1-flash-1214",
+   "url": "/model/together-ai-deepseek-v4-1-flash-1214"
+  },
+  {
    "cached_input_per_1m": null,
    "capabilities": {},
    "context_window": null,
@@ -30346,6 +30386,25 @@
    "provider_slug": "together_ai",
    "slug": "together-ai-llama-3-2-3b-instruct",
    "url": "/model/together-ai-llama-3-2-3b-instruct"
+  },
+  {
+   "cached_input_per_1m": 0.0012,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.06,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "DeepSeek V4.1 Flash 1214 Spot",
+   "output_per_1m": 0.24,
+   "provider": "Together AI",
+   "provider_slug": "together_ai",
+   "slug": "together-ai-deepseek-v4-1-flash-1214-spot",
+   "url": "/model/together-ai-deepseek-v4-1-flash-1214-spot"
   },
   {
    "cached_input_per_1m": null,
@@ -31117,6 +31176,24 @@
    "provider_slug": "vertex_ai",
    "slug": "vertex-ai-gemini-2-0-flash-lite",
    "url": "/model/vertex-ai-gemini-2-0-flash-lite"
+  },
+  {
+   "cached_input_per_1m": 0.002,
+   "capabilities": {
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.07,
+   "kind": "chat",
+   "max_output": 524288,
+   "name": "Muse Ember 1.1",
+   "output_per_1m": 0.35,
+   "provider": "Google Vertex AI",
+   "provider_slug": "vertex_ai",
+   "slug": "vertex-ai-muse-ember-1-1",
+   "url": "/model/vertex-ai-muse-ember-1-1"
   },
   {
    "cached_input_per_1m": null,

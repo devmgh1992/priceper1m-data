@@ -1,8 +1,8 @@
 {
  "count": 34,
  "docs": "Prices are USD per 1,000,000 tokens. min/max input price across the provider's tracked chat models.",
- "endpoints_tracked": 1888,
- "generated_at": "2026-12-16T08:35:02.172883+00:00",
+ "endpoints_tracked": 1892,
+ "generated_at": "2026-12-16T21:04:49.415225+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "providers": [
   {
@@ -74,7 +74,7 @@
    "label": "Together AI",
    "max_input_per_1m": 3.5,
    "min_input_per_1m": 0,
-   "models": 87,
+   "models": 89,
    "provider": "together_ai"
   },
   {
@@ -129,8 +129,8 @@
    "category": "platform",
    "label": "Google Vertex AI",
    "max_input_per_1m": 4,
-   "min_input_per_1m": 0.075,
-   "models": 36,
+   "min_input_per_1m": 0.07,
+   "models": 37,
    "provider": "vertex_ai"
   },
   {
@@ -138,7 +138,7 @@
    "label": "Baseten",
    "max_input_per_1m": 3,
    "min_input_per_1m": 0.1,
-   "models": 35,
+   "models": 36,
    "provider": "baseten"
   },
   {
@@ -225,7 +225,7 @@
    "category": "first-party",
    "label": "Meta",
    "max_input_per_1m": 4,
-   "min_input_per_1m": 0,
+   "min_input_per_1m": 0.07,
    "models": 8,
    "provider": "meta"
   },
