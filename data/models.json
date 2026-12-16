@@ -1,7 +1,7 @@
 {
- "count": 1874,
+ "count": 1888,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-15T13:57:03.444756+00:00",
+ "generated_at": "2026-12-16T08:35:02.172883+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -2465,6 +2465,22 @@
    "url": "/model/gemini-lyria-realtime-exp"
   },
   {
+   "cached_input_per_1m": null,
+   "capabilities": {
+    "audio": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0,
+   "kind": "audio",
+   "max_output": 65536,
+   "name": "Lyria 4",
+   "output_per_1m": 0,
+   "provider": "Google Gemini",
+   "provider_slug": "gemini",
+   "slug": "gemini-lyria-4",
+   "url": "/model/gemini-lyria-4"
+  },
+  {
    "cached_input_per_1m": 0.2,
    "capabilities": {
     "prompt_caching": true,
@@ -4580,6 +4596,26 @@
    "url": "/model/openai-gpt-6-2-astra-healthcare"
   },
   {
+   "cached_input_per_1m": 0.4,
+   "capabilities": {
+    "audio": true,
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 922000,
+   "input_per_1m": 8,
+   "kind": "chat",
+   "max_output": 128000,
+   "name": "GPT 6.3 Astra Healthcare",
+   "output_per_1m": 40,
+   "provider": "OpenAI",
+   "provider_slug": "openai",
+   "slug": "openai-gpt-6-3-astra-healthcare",
+   "url": "/model/openai-gpt-6-3-astra-healthcare"
+  },
+  {
    "cached_input_per_1m": null,
    "capabilities": {
     "prompt_caching": true,
@@ -5693,6 +5729,25 @@
    "url": "/model/openai-gpt-6-1-terra"
   },
   {
+   "cached_input_per_1m": 0.05,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 922000,
+   "input_per_1m": 1,
+   "kind": "chat",
+   "max_output": 128000,
+   "name": "GPT 6.1 Terra Healthcare",
+   "output_per_1m": 5,
+   "provider": "OpenAI",
+   "provider_slug": "openai",
+   "slug": "openai-gpt-6-1-terra-healthcare",
+   "url": "/model/openai-gpt-6-1-terra-healthcare"
+  },
+  {
    "cached_input_per_1m": 0.075,
    "capabilities": {
     "prompt_caching": true,
@@ -6150,6 +6205,25 @@
    "provider_slug": "openai",
    "slug": "openai-text-embedding-ada-002-v2",
    "url": "/model/openai-text-embedding-ada-002-v2"
+  },
+  {
+   "cached_input_per_1m": 0.01,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 922000,
+   "input_per_1m": 0.1,
+   "kind": "chat",
+   "max_output": 128000,
+   "name": "GPT 6 Luna Healthcare",
+   "output_per_1m": 0.5,
+   "provider": "OpenAI",
+   "provider_slug": "openai",
+   "slug": "openai-gpt-6-luna-healthcare",
+   "url": "/model/openai-gpt-6-luna-healthcare"
   },
   {
    "cached_input_per_1m": 0.005,
@@ -8844,6 +8918,25 @@
    "url": "/model/azure-gpt-6-2-astra"
   },
   {
+   "cached_input_per_1m": 0.4,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 922000,
+   "input_per_1m": 8,
+   "kind": "chat",
+   "max_output": 128000,
+   "name": "GPT 6.3 Astra",
+   "output_per_1m": 40,
+   "provider": "Azure OpenAI",
+   "provider_slug": "azure",
+   "slug": "azure-gpt-6-3-astra",
+   "url": "/model/azure-gpt-6-3-astra"
+  },
+  {
    "cached_input_per_1m": null,
    "capabilities": {
     "prompt_caching": true,
@@ -10897,6 +10990,25 @@
    "provider_slug": "baseten",
    "slug": "baseten-deepseek-v4-1-flash-1017",
    "url": "/model/baseten-deepseek-v4-1-flash-1017"
+  },
+  {
+   "cached_input_per_1m": 0.007,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.3,
+   "kind": "chat",
+   "max_output": 262144,
+   "name": "DeepSeek V4.1 Flash 1214",
+   "output_per_1m": 1.2,
+   "provider": "Baseten",
+   "provider_slug": "baseten",
+   "slug": "baseten-deepseek-v4-1-flash-1214",
+   "url": "/model/baseten-deepseek-v4-1-flash-1214"
   },
   {
    "cached_input_per_1m": 0.04,
@@ -13930,6 +14042,25 @@
    "url": "/model/databricks-system-ai-gpt-6-2-astra"
   },
   {
+   "cached_input_per_1m": 0.4,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 922000,
+   "input_per_1m": 8,
+   "kind": "chat",
+   "max_output": 128000,
+   "name": "System.ai.gpt 6 3 Astra",
+   "output_per_1m": 40,
+   "provider": "Databricks",
+   "provider_slug": "databricks",
+   "slug": "databricks-system-ai-gpt-6-3-astra",
+   "url": "/model/databricks-system-ai-gpt-6-3-astra"
+  },
+  {
    "cached_input_per_1m": 0.50001,
    "capabilities": {
     "prompt_caching": true,
@@ -14933,6 +15064,25 @@
    "url": "/model/databricks-databricks-gemini-3-flash"
   },
   {
+   "cached_input_per_1m": 0.014,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.59997,
+   "kind": "chat",
+   "max_output": 384000,
+   "name": "Databricks Deepseek V4 1 Flash 1017 Fast",
+   "output_per_1m": 2.40002,
+   "provider": "Databricks",
+   "provider_slug": "databricks",
+   "slug": "databricks-databricks-deepseek-v4-1-flash-1017-fast",
+   "url": "/model/databricks-databricks-deepseek-v4-1-flash-1017-fast"
+  },
+  {
    "cached_input_per_1m": 0.50001,
    "capabilities": {},
    "context_window": 128000,
@@ -15072,6 +15222,25 @@
    "provider_slug": "databricks",
    "slug": "databricks-databricks-deepseek-v4-1-flash-1017",
    "url": "/model/databricks-databricks-deepseek-v4-1-flash-1017"
+  },
+  {
+   "cached_input_per_1m": 0.006,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1000000,
+   "input_per_1m": 0.3,
+   "kind": "chat",
+   "max_output": 384000,
+   "name": "Databricks Deepseek V4 1 Flash 1214",
+   "output_per_1m": 1.2,
+   "provider": "Databricks",
+   "provider_slug": "databricks",
+   "slug": "databricks-databricks-deepseek-v4-1-flash-1214",
+   "url": "/model/databricks-databricks-deepseek-v4-1-flash-1214"
   },
   {
    "cached_input_per_1m": 0.02499,
@@ -20055,6 +20224,25 @@
    "url": "/model/fireworks-ai-qwen3p7-plus"
   },
   {
+   "cached_input_per_1m": 0.0075,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.375,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4p1 Flash 1214 Ultrafast",
+   "output_per_1m": 1.5,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-deepseek-v4p1-flash-1214-ultrafast",
+   "url": "/model/fireworks-ai-deepseek-v4p1-flash-1214-ultrafast"
+  },
+  {
    "cached_input_per_1m": 0.04,
    "capabilities": {
     "reasoning": true,
@@ -21606,6 +21794,25 @@
    "url": "/model/fireworks-ai-zephyr-7b-beta"
   },
   {
+   "cached_input_per_1m": 0.00375,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.1875,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4p1 Flash 1214 Us",
+   "output_per_1m": 0.75,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-deepseek-v4p1-flash-1214-us",
+   "url": "/model/fireworks-ai-deepseek-v4p1-flash-1214-us"
+  },
+  {
    "cached_input_per_1m": 0.015,
    "capabilities": {
     "reasoning": true,
@@ -21838,6 +22045,25 @@
    "provider_slug": "fireworks_ai",
    "slug": "fireworks-ai-inkling-2-mini",
    "url": "/model/fireworks-ai-inkling-2-mini"
+  },
+  {
+   "cached_input_per_1m": 0.003,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.15,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4p1 Flash 1214",
+   "output_per_1m": 0.6,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-deepseek-v4p1-flash-1214",
+   "url": "/model/fireworks-ai-deepseek-v4p1-flash-1214"
   },
   {
    "cached_input_per_1m": 0.028,
@@ -22434,6 +22660,25 @@
    "url": "/model/fireworks-ai-qwen3-embedding-8b"
   },
   {
+   "cached_input_per_1m": 0.001875,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.09375,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4p1 Flash 1214 Us Spot",
+   "output_per_1m": 0.375,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-deepseek-v4p1-flash-1214-us-spot",
+   "url": "/model/fireworks-ai-deepseek-v4p1-flash-1214-us-spot"
+  },
+  {
    "cached_input_per_1m": 0.015,
    "capabilities": {
     "prompt_caching": true,
@@ -22506,6 +22751,25 @@
    "provider_slug": "fireworks_ai",
    "slug": "fireworks-ai-inkling-2-mini-spot",
    "url": "/model/fireworks-ai-inkling-2-mini-spot"
+  },
+  {
+   "cached_input_per_1m": 0.0015,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.075,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4p1 Flash 1214 Spot",
+   "output_per_1m": 0.3,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-deepseek-v4p1-flash-1214-spot",
+   "url": "/model/fireworks-ai-deepseek-v4p1-flash-1214-spot"
   },
   {
    "cached_input_per_1m": 0.035,

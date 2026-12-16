@@ -1,5 +1,5 @@
 {
- "count_changes": 1299,
+ "count_changes": 1313,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -699,6 +699,16 @@
     },
     {
      "field": null,
+     "name": "Lyria 4",
+     "new": 0,
+     "old": null,
+     "pct": null,
+     "provider": "Google Gemini",
+     "slug": "gemini-lyria-4",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Muse Wonder 1.0",
      "new": 4,
      "old": null,
@@ -1208,6 +1218,16 @@
      "type": "added"
     },
     {
+     "field": null,
+     "name": "GPT 6.3 Astra Healthcare",
+     "new": 8,
+     "old": null,
+     "pct": null,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-6-3-astra-healthcare",
+     "type": "added"
+    },
+    {
      "field": "input_per_1m",
      "name": "GPT 5.6",
      "new": 5,
@@ -1468,6 +1488,16 @@
      "type": "added"
     },
     {
+     "field": null,
+     "name": "GPT 6.1 Terra Healthcare",
+     "new": 1,
+     "old": null,
+     "pct": null,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-6-1-terra-healthcare",
+     "type": "added"
+    },
+    {
      "field": "context_window",
      "name": "GPT 5.1 Codex Mini",
      "new": 400000,
@@ -1485,6 +1515,16 @@
      "pct": null,
      "provider": "OpenAI",
      "slug": "openai-gpt-6-luna",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "GPT 6 Luna Healthcare",
+     "new": 0.1,
+     "old": null,
+     "pct": null,
+     "provider": "OpenAI",
+     "slug": "openai-gpt-6-luna-healthcare",
      "type": "added"
     },
     {
@@ -2135,6 +2175,16 @@
      "pct": null,
      "provider": "Azure OpenAI",
      "slug": "azure-gpt-6-2-astra",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "GPT 6.3 Astra",
+     "new": 8,
+     "old": null,
+     "pct": null,
+     "provider": "Azure OpenAI",
+     "slug": "azure-gpt-6-3-astra",
      "type": "added"
     },
     {
@@ -2965,6 +3015,16 @@
      "pct": null,
      "provider": "Baseten",
      "slug": "baseten-deepseek-v4-1-flash-1017",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "DeepSeek V4.1 Flash 1214",
+     "new": 0.3,
+     "old": null,
+     "pct": null,
+     "provider": "Baseten",
+     "slug": "baseten-deepseek-v4-1-flash-1214",
      "type": "added"
     },
     {
@@ -4128,6 +4188,16 @@
      "type": "added"
     },
     {
+     "field": null,
+     "name": "System.ai.gpt 6 3 Astra",
+     "new": 8,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-system-ai-gpt-6-3-astra",
+     "type": "added"
+    },
+    {
      "field": "input_per_1m",
      "name": "Databricks GPT 5 6 Sol",
      "new": 5.00003,
@@ -4499,6 +4569,16 @@
     },
     {
      "field": null,
+     "name": "Databricks Deepseek V4 1 Flash 1017 Fast",
+     "new": 0.59997,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-databricks-deepseek-v4-1-flash-1017-fast",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Databricks Gemini 3 1 Flash Lite Image",
      "new": 0.31248,
      "old": null,
@@ -4525,6 +4605,16 @@
      "pct": null,
      "provider": "Databricks",
      "slug": "databricks-databricks-deepseek-v4-1-flash-1017",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Databricks Deepseek V4 1 Flash 1214",
+     "new": 0.3,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-databricks-deepseek-v4-1-flash-1214",
      "type": "added"
     },
     {
@@ -5909,6 +5999,16 @@
     },
     {
      "field": null,
+     "name": "Deepseek V4p1 Flash 1214 Ultrafast",
+     "new": 0.375,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-deepseek-v4p1-flash-1214-ultrafast",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Glm 5p3 Flex Spot",
      "new": 0.35,
      "old": null,
@@ -6108,6 +6208,16 @@
      "type": "changed"
     },
     {
+     "field": null,
+     "name": "Deepseek V4p1 Flash 1214 Us",
+     "new": 0.1875,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-deepseek-v4p1-flash-1214-us",
+     "type": "added"
+    },
+    {
      "field": "max_output",
      "name": "Glm 5p3 Flash",
      "new": 1048576,
@@ -6189,6 +6299,16 @@
     },
     {
      "field": null,
+     "name": "Deepseek V4p1 Flash 1214",
+     "new": 0.15,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-deepseek-v4p1-flash-1214",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Glm 5p3 Flash Us Spot",
      "new": 0.1125,
      "old": null,
@@ -6259,6 +6379,16 @@
     },
     {
      "field": null,
+     "name": "Deepseek V4p1 Flash 1214 Us Spot",
+     "new": 0.09375,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-deepseek-v4p1-flash-1214-us-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Glm 5p3 Flash Flex",
      "new": 0.075,
      "old": null,
@@ -6295,6 +6425,16 @@
      "pct": null,
      "provider": "Fireworks AI",
      "slug": "fireworks-ai-inkling-2-mini-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4p1 Flash 1214 Spot",
+     "new": 0.075,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-deepseek-v4p1-flash-1214-spot",
      "type": "added"
     },
     {
@@ -12998,9 +13138,9 @@
      "type": "removed"
     }
    ],
-   "count": 1299,
-   "date": "2026-12-15",
-   "generated_at": "2026-12-15T13:57:03.444756+00:00"
+   "count": 1313,
+   "date": "2026-12-16",
+   "generated_at": "2026-12-16T08:35:02.172883+00:00"
   },
   {
    "baseline": true,

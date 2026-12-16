@@ -1,8 +1,8 @@
 {
  "count": 34,
  "docs": "Prices are USD per 1,000,000 tokens. min/max input price across the provider's tracked chat models.",
- "endpoints_tracked": 1874,
- "generated_at": "2026-12-15T13:57:03.444756+00:00",
+ "endpoints_tracked": 1888,
+ "generated_at": "2026-12-16T08:35:02.172883+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "providers": [
   {
@@ -10,7 +10,7 @@
    "label": "Fireworks AI",
    "max_input_per_1m": 5,
    "min_input_per_1m": 0,
-   "models": 323,
+   "models": 328,
    "provider": "fireworks_ai"
   },
   {
@@ -42,7 +42,7 @@
    "label": "OpenAI",
    "max_input_per_1m": 150,
    "min_input_per_1m": 0.02,
-   "models": 125,
+   "models": 128,
    "provider": "openai"
   },
   {
@@ -50,7 +50,7 @@
    "label": "Azure OpenAI",
    "max_input_per_1m": 30,
    "min_input_per_1m": 0.022,
-   "models": 107,
+   "models": 108,
    "provider": "azure"
   },
   {
@@ -58,7 +58,7 @@
    "label": "Databricks",
    "max_input_per_1m": 29.99997,
    "min_input_per_1m": 0,
-   "models": 91,
+   "models": 94,
    "provider": "databricks"
   },
   {
@@ -106,7 +106,7 @@
    "label": "Google Gemini",
    "max_input_per_1m": 4,
    "min_input_per_1m": 0,
-   "models": 48,
+   "models": 49,
    "provider": "gemini"
   },
   {
@@ -138,7 +138,7 @@
    "label": "Baseten",
    "max_input_per_1m": 3,
    "min_input_per_1m": 0.1,
-   "models": 34,
+   "models": 35,
    "provider": "baseten"
   },
   {
