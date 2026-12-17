@@ -1,7 +1,7 @@
 {
- "count": 1892,
+ "count": 1893,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-16T21:04:49.415225+00:00",
+ "generated_at": "2026-12-17T05:53:32.616085+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -10875,25 +10875,6 @@
    "url": "/model/baseten-deepseek-v4-1-flash-1017-fast"
   },
   {
-   "cached_input_per_1m": 0.014,
-   "capabilities": {
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true,
-    "vision": true
-   },
-   "context_window": 1048576,
-   "input_per_1m": 0.6,
-   "kind": "chat",
-   "max_output": 262144,
-   "name": "DeepSeek V4.1 Flash 1214 Fast",
-   "output_per_1m": 2.4,
-   "provider": "Baseten",
-   "provider_slug": "baseten",
-   "slug": "baseten-deepseek-v4-1-flash-1214-fast",
-   "url": "/model/baseten-deepseek-v4-1-flash-1214-fast"
-  },
-  {
    "cached_input_per_1m": null,
    "capabilities": {},
    "context_window": null,
@@ -10925,6 +10906,25 @@
    "provider_slug": "baseten",
    "slug": "baseten-inkling-small",
    "url": "/model/baseten-inkling-small"
+  },
+  {
+   "cached_input_per_1m": 0.01,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.5,
+   "kind": "chat",
+   "max_output": 262144,
+   "name": "DeepSeek V4.1 Flash 1214 Fast",
+   "output_per_1m": 2,
+   "provider": "Baseten",
+   "provider_slug": "baseten",
+   "slug": "baseten-deepseek-v4-1-flash-1214-fast",
+   "url": "/model/baseten-deepseek-v4-1-flash-1214-fast"
   },
   {
    "cached_input_per_1m": 0.04,
@@ -11011,7 +11011,7 @@
    "url": "/model/baseten-deepseek-v4-1-flash-1017"
   },
   {
-   "cached_input_per_1m": 0.007,
+   "cached_input_per_1m": 0.005,
    "capabilities": {
     "prompt_caching": true,
     "reasoning": true,
@@ -11019,11 +11019,11 @@
     "vision": true
    },
    "context_window": 1048576,
-   "input_per_1m": 0.3,
+   "input_per_1m": 0.25,
    "kind": "chat",
    "max_output": 262144,
    "name": "DeepSeek V4.1 Flash 1214",
-   "output_per_1m": 1.2,
+   "output_per_1m": 1,
    "provider": "Baseten",
    "provider_slug": "baseten",
    "slug": "baseten-deepseek-v4-1-flash-1214",
@@ -19749,6 +19749,25 @@
    "provider_slug": "fireworks_ai",
    "slug": "fireworks-ai-yi-34b-chat",
    "url": "/model/fireworks-ai-yi-34b-chat"
+  },
+  {
+   "cached_input_per_1m": 0.05,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.8,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Minimax M4",
+   "output_per_1m": 3.1,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-minimax-m4",
+   "url": "/model/fireworks-ai-minimax-m4"
   },
   {
    "cached_input_per_1m": 0.0375,
