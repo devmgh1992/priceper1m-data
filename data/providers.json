@@ -1,8 +1,8 @@
 {
  "count": 34,
  "docs": "Prices are USD per 1,000,000 tokens. min/max input price across the provider's tracked chat models.",
- "endpoints_tracked": 1893,
- "generated_at": "2026-12-17T13:07:25.451826+00:00",
+ "endpoints_tracked": 1898,
+ "generated_at": "2026-12-17T22:06:18.649738+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "providers": [
   {
@@ -10,7 +10,7 @@
    "label": "Fireworks AI",
    "max_input_per_1m": 5,
    "min_input_per_1m": 0,
-   "models": 329,
+   "models": 330,
    "provider": "fireworks_ai"
   },
   {
@@ -98,7 +98,7 @@
    "label": "Mistral AI",
    "max_input_per_1m": 2,
    "min_input_per_1m": 0,
-   "models": 56,
+   "models": 60,
    "provider": "mistral"
   },
   {

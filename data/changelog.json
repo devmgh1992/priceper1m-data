@@ -1,5 +1,5 @@
 {
- "count_changes": 1318,
+ "count_changes": 1323,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -959,12 +959,52 @@
     },
     {
      "field": null,
+     "name": "Mistral 5 Flash",
+     "new": 0.21,
+     "old": null,
+     "pct": null,
+     "provider": "Mistral AI",
+     "slug": "mistral-mistral-5-flash",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Mistral 5 0 Flash",
+     "new": 0.21,
+     "old": null,
+     "pct": null,
+     "provider": "Mistral AI",
+     "slug": "mistral-mistral-5-0-flash",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Zai Glm 5 3 Flash",
      "new": 0.15,
      "old": null,
      "pct": null,
      "provider": "Mistral AI",
      "slug": "mistral-zai-glm-5-3-flash",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Mistral 5 Nano",
+     "new": 0.105,
+     "old": null,
+     "pct": null,
+     "provider": "Mistral AI",
+     "slug": "mistral-mistral-5-nano",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Mistral 5 0 Nano",
+     "new": 0.105,
+     "old": null,
+     "pct": null,
+     "provider": "Mistral AI",
+     "slug": "mistral-mistral-5-0-nano",
      "type": "added"
     },
     {
@@ -6455,6 +6495,16 @@
      "pct": null,
      "provider": "Fireworks AI",
      "slug": "fireworks-ai-deepseek-v4p1-flash-1214-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4p1 Flash 1214 Flex",
+     "new": 0.075,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-deepseek-v4p1-flash-1214-flex",
      "type": "added"
     },
     {
@@ -13188,9 +13238,9 @@
      "type": "removed"
     }
    ],
-   "count": 1318,
+   "count": 1323,
    "date": "2026-12-17",
-   "generated_at": "2026-12-17T13:07:25.451826+00:00"
+   "generated_at": "2026-12-17T22:06:18.649738+00:00"
   },
   {
    "baseline": true,

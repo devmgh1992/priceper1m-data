@@ -1,7 +1,7 @@
 {
- "count": 1893,
+ "count": 1898,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-17T13:07:25.451826+00:00",
+ "generated_at": "2026-12-17T22:06:18.649738+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -3315,6 +3315,44 @@
    "url": "/model/mistral-mistral-tiny"
   },
   {
+   "cached_input_per_1m": 0.025,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.21,
+   "kind": "chat",
+   "max_output": 256000,
+   "name": "Mistral 5 Flash",
+   "output_per_1m": 0.6,
+   "provider": "Mistral AI",
+   "provider_slug": "mistral",
+   "slug": "mistral-mistral-5-flash",
+   "url": "/model/mistral-mistral-5-flash"
+  },
+  {
+   "cached_input_per_1m": 0.025,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.21,
+   "kind": "chat",
+   "max_output": 256000,
+   "name": "Mistral 5 0 Flash",
+   "output_per_1m": 0.6,
+   "provider": "Mistral AI",
+   "provider_slug": "mistral",
+   "slug": "mistral-mistral-5-0-flash",
+   "url": "/model/mistral-mistral-5-0-flash"
+  },
+  {
    "cached_input_per_1m": 0.02,
    "capabilities": {
     "tools": true,
@@ -3534,6 +3572,44 @@
    "provider_slug": "mistral",
    "slug": "mistral-mistral-vibe-cli-fast",
    "url": "/model/mistral-mistral-vibe-cli-fast"
+  },
+  {
+   "cached_input_per_1m": 0.0125,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.105,
+   "kind": "chat",
+   "max_output": 256000,
+   "name": "Mistral 5 Nano",
+   "output_per_1m": 0.3,
+   "provider": "Mistral AI",
+   "provider_slug": "mistral",
+   "slug": "mistral-mistral-5-nano",
+   "url": "/model/mistral-mistral-5-nano"
+  },
+  {
+   "cached_input_per_1m": 0.0125,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.105,
+   "kind": "chat",
+   "max_output": 256000,
+   "name": "Mistral 5 0 Nano",
+   "output_per_1m": 0.3,
+   "provider": "Mistral AI",
+   "provider_slug": "mistral",
+   "slug": "mistral-mistral-5-0-nano",
+   "url": "/model/mistral-mistral-5-0-nano"
   },
   {
    "cached_input_per_1m": 0.01,
@@ -22810,6 +22886,25 @@
    "provider_slug": "fireworks_ai",
    "slug": "fireworks-ai-deepseek-v4p1-flash-1214-spot",
    "url": "/model/fireworks-ai-deepseek-v4p1-flash-1214-spot"
+  },
+  {
+   "cached_input_per_1m": 0.0015,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.075,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4p1 Flash 1214 Flex",
+   "output_per_1m": 0.3,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-deepseek-v4p1-flash-1214-flex",
+   "url": "/model/fireworks-ai-deepseek-v4p1-flash-1214-flex"
   },
   {
    "cached_input_per_1m": 0.035,
