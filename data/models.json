@@ -1,7 +1,7 @@
 {
- "count": 1898,
+ "count": 1903,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-17T22:06:18.649738+00:00",
+ "generated_at": "2026-12-18T05:24:52.046990+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -24913,6 +24913,25 @@
    "url": "/model/novita-qwen3-8-max"
   },
   {
+   "cached_input_per_1m": 0.2,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 2,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Kimi K3.1 Pro",
+   "output_per_1m": 10,
+   "provider": "Novita AI",
+   "provider_slug": "novita",
+   "slug": "novita-kimi-k3-1-pro",
+   "url": "/model/novita-kimi-k3-1-pro"
+  },
+  {
    "cached_input_per_1m": 0.135,
    "capabilities": {
     "prompt_caching": true,
@@ -24963,6 +24982,25 @@
    "url": "/model/novita-l31-70b-euryale-v2-2"
   },
   {
+   "cached_input_per_1m": 0.071,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1000000,
+   "input_per_1m": 1.413,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Qwen4 Max",
+   "output_per_1m": 4.24,
+   "provider": "Novita AI",
+   "provider_slug": "novita",
+   "slug": "novita-qwen4-max",
+   "url": "/model/novita-qwen4-max"
+  },
+  {
    "cached_input_per_1m": 0.26,
    "capabilities": {
     "prompt_caching": true,
@@ -24997,6 +25035,25 @@
    "provider_slug": "novita",
    "slug": "novita-glm-5-2",
    "url": "/model/novita-glm-5-2"
+  },
+  {
+   "cached_input_per_1m": 0.26,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.4,
+   "kind": "chat",
+   "max_output": 131072,
+   "name": "Glm 5.4",
+   "output_per_1m": 4.4,
+   "provider": "Novita AI",
+   "provider_slug": "novita",
+   "slug": "novita-glm-5-4",
+   "url": "/model/novita-glm-5-4"
   },
   {
    "cached_input_per_1m": 0.26,
@@ -25929,6 +25986,44 @@
    "url": "/model/novita-minimax-m2-5"
   },
   {
+   "cached_input_per_1m": 0.006,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.3,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4.1 Flash",
+   "output_per_1m": 1.2,
+   "provider": "Novita AI",
+   "provider_slug": "novita",
+   "slug": "novita-deepseek-v4-1-flash",
+   "url": "/model/novita-deepseek-v4-1-flash"
+  },
+  {
+   "cached_input_per_1m": 0.006,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.3,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4.1 Flash 1214",
+   "output_per_1m": 1.2,
+   "provider": "Novita AI",
+   "provider_slug": "novita",
+   "slug": "novita-deepseek-v4-1-flash-1214",
+   "url": "/model/novita-deepseek-v4-1-flash-1214"
+  },
+  {
    "cached_input_per_1m": null,
    "capabilities": {},
    "context_window": 123000,
@@ -26062,6 +26157,20 @@
   },
   {
    "cached_input_per_1m": null,
+   "capabilities": {},
+   "context_window": 16384,
+   "input_per_1m": 0.259,
+   "kind": "chat",
+   "max_output": 8192,
+   "name": "Qwen Mt Plus",
+   "output_per_1m": 0.775,
+   "provider": "Novita AI",
+   "provider_slug": "novita",
+   "slug": "novita-qwen-mt-plus",
+   "url": "/model/novita-qwen-mt-plus"
+  },
+  {
+   "cached_input_per_1m": null,
    "capabilities": {
     "audio": true,
     "reasoning": true,
@@ -26096,20 +26205,6 @@
    "provider_slug": "novita",
    "slug": "novita-qwen3-omni-30b-a3b-instruct",
    "url": "/model/novita-qwen3-omni-30b-a3b-instruct"
-  },
-  {
-   "cached_input_per_1m": null,
-   "capabilities": {},
-   "context_window": 16384,
-   "input_per_1m": 0.25,
-   "kind": "chat",
-   "max_output": 8192,
-   "name": "Qwen Mt Plus",
-   "output_per_1m": 0.75,
-   "provider": "Novita AI",
-   "provider_slug": "novita",
-   "slug": "novita-qwen-mt-plus",
-   "url": "/model/novita-qwen-mt-plus"
   },
   {
    "cached_input_per_1m": null,

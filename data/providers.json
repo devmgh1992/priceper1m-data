@@ -1,8 +1,8 @@
 {
  "count": 34,
  "docs": "Prices are USD per 1,000,000 tokens. min/max input price across the provider's tracked chat models.",
- "endpoints_tracked": 1898,
- "generated_at": "2026-12-17T22:06:18.649738+00:00",
+ "endpoints_tracked": 1903,
+ "generated_at": "2026-12-18T05:24:52.046990+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "providers": [
   {
@@ -26,7 +26,7 @@
    "label": "Novita AI",
    "max_input_per_1m": 4,
    "min_input_per_1m": 0.01,
-   "models": 132,
+   "models": 137,
    "provider": "novita"
   },
   {

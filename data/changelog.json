@@ -1,5 +1,5 @@
 {
- "count_changes": 1323,
+ "count_changes": 1330,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -7178,6 +7178,36 @@
      "type": "changed"
     },
     {
+     "field": null,
+     "name": "Kimi K3.1 Pro",
+     "new": 2,
+     "old": null,
+     "pct": null,
+     "provider": "Novita AI",
+     "slug": "novita-kimi-k3-1-pro",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Qwen4 Max",
+     "new": 1.413,
+     "old": null,
+     "pct": null,
+     "provider": "Novita AI",
+     "slug": "novita-qwen4-max",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Glm 5.4",
+     "new": 1.4,
+     "old": null,
+     "pct": null,
+     "provider": "Novita AI",
+     "slug": "novita-glm-5-4",
+     "type": "added"
+    },
+    {
      "field": "cached_input_per_1m",
      "name": "Deepseek V4 Pro 0813",
      "new": 0.044,
@@ -7215,6 +7245,46 @@
      "pct": -45,
      "provider": "Novita AI",
      "slug": "novita-macaron-v1-venti",
+     "type": "changed"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4.1 Flash",
+     "new": 0.3,
+     "old": null,
+     "pct": null,
+     "provider": "Novita AI",
+     "slug": "novita-deepseek-v4-1-flash",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4.1 Flash 1214",
+     "new": 0.3,
+     "old": null,
+     "pct": null,
+     "provider": "Novita AI",
+     "slug": "novita-deepseek-v4-1-flash-1214",
+     "type": "added"
+    },
+    {
+     "field": "input_per_1m",
+     "name": "Qwen Mt Plus",
+     "new": 0.259,
+     "old": 0.25,
+     "pct": 3.6,
+     "provider": "Novita AI",
+     "slug": "novita-qwen-mt-plus",
+     "type": "changed"
+    },
+    {
+     "field": "output_per_1m",
+     "name": "Qwen Mt Plus",
+     "new": 0.775,
+     "old": 0.75,
+     "pct": 3.33,
+     "provider": "Novita AI",
+     "slug": "novita-qwen-mt-plus",
      "type": "changed"
     },
     {
@@ -13238,9 +13308,9 @@
      "type": "removed"
     }
    ],
-   "count": 1323,
-   "date": "2026-12-17",
-   "generated_at": "2026-12-17T22:06:18.649738+00:00"
+   "count": 1330,
+   "date": "2026-12-18",
+   "generated_at": "2026-12-18T05:24:52.046990+00:00"
   },
   {
    "baseline": true,
