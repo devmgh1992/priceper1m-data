@@ -1,7 +1,7 @@
 {
- "count": 1903,
+ "count": 1904,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-18T05:24:52.046990+00:00",
+ "generated_at": "2026-12-18T12:47:39.011790+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -29983,6 +29983,25 @@
    "provider_slug": "together_ai",
    "slug": "together-ai-qwen3-vl-32b-instruct",
    "url": "/model/together-ai-qwen3-vl-32b-instruct"
+  },
+  {
+   "cached_input_per_1m": 0.0096,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.48,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "DeepSeek V4.1 Flash 1214 Fast",
+   "output_per_1m": 1.92,
+   "provider": "Together AI",
+   "provider_slug": "together_ai",
+   "slug": "together-ai-deepseek-v4-1-flash-1214-fast",
+   "url": "/model/together-ai-deepseek-v4-1-flash-1214-fast"
   },
   {
    "cached_input_per_1m": null,

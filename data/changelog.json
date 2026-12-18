@@ -1,5 +1,5 @@
 {
- "count_changes": 1330,
+ "count_changes": 1331,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -8278,6 +8278,16 @@
      "type": "changed"
     },
     {
+     "field": null,
+     "name": "DeepSeek V4.1 Flash 1214 Fast",
+     "new": 0.48,
+     "old": null,
+     "pct": null,
+     "provider": "Together AI",
+     "slug": "together-ai-deepseek-v4-1-flash-1214-fast",
+     "type": "added"
+    },
+    {
      "field": "context_window",
      "name": "GLM 4.7",
      "new": 202752,
@@ -13308,9 +13318,9 @@
      "type": "removed"
     }
    ],
-   "count": 1330,
+   "count": 1331,
    "date": "2026-12-18",
-   "generated_at": "2026-12-18T05:24:52.046990+00:00"
+   "generated_at": "2026-12-18T12:47:39.011790+00:00"
   },
   {
    "baseline": true,
