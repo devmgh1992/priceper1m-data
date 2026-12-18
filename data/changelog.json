@@ -1,5 +1,5 @@
 {
- "count_changes": 1331,
+ "count_changes": 1336,
  "count_runs": 2,
  "docs": "Each run is one dataset refresh. changes[] entries are diffs: changed (field old -> new, pct), added, removed.",
  "license": "CC BY 4.0 — attribution appreciated",
@@ -455,6 +455,26 @@
      "pct": null,
      "provider": "Google Gemini",
      "slug": "gemini-gemini-4-hydrogen",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Gemini Helium",
+     "new": 1.5,
+     "old": null,
+     "pct": null,
+     "provider": "Google Gemini",
+     "slug": "gemini-gemini-helium",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Gemini 4 Helium Eap",
+     "new": 1.5,
+     "old": null,
+     "pct": null,
+     "provider": "Google Gemini",
+     "slug": "gemini-gemini-4-helium-eap",
      "type": "added"
     },
     {
@@ -4668,6 +4688,16 @@
      "type": "added"
     },
     {
+     "field": null,
+     "name": "Databricks Deepseek V4 1 Flash 1214 Fast",
+     "new": 0.3,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-databricks-deepseek-v4-1-flash-1214-fast",
+     "type": "added"
+    },
+    {
      "field": "input_per_1m",
      "name": "Databricks GPT 5 6 Luna",
      "new": 0.19999,
@@ -6535,6 +6565,16 @@
      "pct": null,
      "provider": "Fireworks AI",
      "slug": "fireworks-ai-glm-5p3-flash-flex-spot",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Deepseek V4p1 Flash 1214 Flex Spot",
+     "new": 0.0375,
+     "old": null,
+     "pct": null,
+     "provider": "Fireworks AI",
+     "slug": "fireworks-ai-deepseek-v4p1-flash-1214-flex-spot",
      "type": "added"
     },
     {
@@ -8845,6 +8885,16 @@
      "pct": null,
      "provider": "Google Vertex AI",
      "slug": "vertex-ai-gemini-4-hydrogen",
+     "type": "added"
+    },
+    {
+     "field": null,
+     "name": "Gemini Helium",
+     "new": 1.5,
+     "old": null,
+     "pct": null,
+     "provider": "Google Vertex AI",
+     "slug": "vertex-ai-gemini-helium",
      "type": "added"
     },
     {
@@ -13318,9 +13368,9 @@
      "type": "removed"
     }
    ],
-   "count": 1331,
+   "count": 1336,
    "date": "2026-12-18",
-   "generated_at": "2026-12-18T12:47:39.011790+00:00"
+   "generated_at": "2026-12-18T21:59:41.826859+00:00"
   },
   {
    "baseline": true,

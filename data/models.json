@@ -1,7 +1,7 @@
 {
- "count": 1904,
+ "count": 1909,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-18T12:47:39.011790+00:00",
+ "generated_at": "2026-12-18T21:59:41.826859+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -1864,6 +1864,46 @@
    "provider_slug": "gemini",
    "slug": "gemini-gemini-4-hydrogen",
    "url": "/model/gemini-gemini-4-hydrogen"
+  },
+  {
+   "cached_input_per_1m": 0.075,
+   "capabilities": {
+    "audio": true,
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.5,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Gemini Helium",
+   "output_per_1m": 7.5,
+   "provider": "Google Gemini",
+   "provider_slug": "gemini",
+   "slug": "gemini-gemini-helium",
+   "url": "/model/gemini-gemini-helium"
+  },
+  {
+   "cached_input_per_1m": 0.075,
+   "capabilities": {
+    "audio": true,
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.5,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Gemini 4 Helium Eap",
+   "output_per_1m": 7.5,
+   "provider": "Google Gemini",
+   "provider_slug": "gemini",
+   "slug": "gemini-gemini-4-helium-eap",
+   "url": "/model/gemini-gemini-4-helium-eap"
   },
   {
    "cached_input_per_1m": null,
@@ -15340,6 +15380,25 @@
    "url": "/model/databricks-databricks-deepseek-v4-1-flash-1214"
   },
   {
+   "cached_input_per_1m": 0.006,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.3,
+   "kind": "chat",
+   "max_output": 384000,
+   "name": "Databricks Deepseek V4 1 Flash 1214 Fast",
+   "output_per_1m": 1.2,
+   "provider": "Databricks",
+   "provider_slug": "databricks",
+   "slug": "databricks-databricks-deepseek-v4-1-flash-1214-fast",
+   "url": "/model/databricks-databricks-deepseek-v4-1-flash-1214-fast"
+  },
+  {
    "cached_input_per_1m": 0.02499,
    "capabilities": {
     "prompt_caching": true,
@@ -22994,6 +23053,25 @@
    "provider_slug": "fireworks_ai",
    "slug": "fireworks-ai-glm-5p3-flash-flex-spot",
    "url": "/model/fireworks-ai-glm-5p3-flash-flex-spot"
+  },
+  {
+   "cached_input_per_1m": 0.00075,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.0375,
+   "kind": "chat",
+   "max_output": 393216,
+   "name": "Deepseek V4p1 Flash 1214 Flex Spot",
+   "output_per_1m": 0.15,
+   "provider": "Fireworks AI",
+   "provider_slug": "fireworks_ai",
+   "slug": "fireworks-ai-deepseek-v4p1-flash-1214-flex-spot",
+   "url": "/model/fireworks-ai-deepseek-v4p1-flash-1214-flex-spot"
   },
   {
    "cached_input_per_1m": 0.0015,
@@ -31105,6 +31183,26 @@
    "provider_slug": "vertex_ai",
    "slug": "vertex-ai-gemini-4-hydrogen",
    "url": "/model/vertex-ai-gemini-4-hydrogen"
+  },
+  {
+   "cached_input_per_1m": 0.075,
+   "capabilities": {
+    "audio": true,
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 1.5,
+   "kind": "chat",
+   "max_output": 1048576,
+   "name": "Gemini Helium",
+   "output_per_1m": 7.5,
+   "provider": "Google Vertex AI",
+   "provider_slug": "vertex_ai",
+   "slug": "vertex-ai-gemini-helium",
+   "url": "/model/vertex-ai-gemini-helium"
   },
   {
    "cached_input_per_1m": 0.15,

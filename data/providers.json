@@ -1,8 +1,8 @@
 {
  "count": 34,
  "docs": "Prices are USD per 1,000,000 tokens. min/max input price across the provider's tracked chat models.",
- "endpoints_tracked": 1904,
- "generated_at": "2026-12-18T12:47:39.011790+00:00",
+ "endpoints_tracked": 1909,
+ "generated_at": "2026-12-18T21:59:41.826859+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "providers": [
   {
@@ -10,7 +10,7 @@
    "label": "Fireworks AI",
    "max_input_per_1m": 5,
    "min_input_per_1m": 0,
-   "models": 330,
+   "models": 331,
    "provider": "fireworks_ai"
   },
   {
@@ -58,7 +58,7 @@
    "label": "Databricks",
    "max_input_per_1m": 29.99997,
    "min_input_per_1m": 0,
-   "models": 94,
+   "models": 95,
    "provider": "databricks"
   },
   {
@@ -106,7 +106,7 @@
    "label": "Google Gemini",
    "max_input_per_1m": 4,
    "min_input_per_1m": 0,
-   "models": 49,
+   "models": 51,
    "provider": "gemini"
   },
   {
@@ -130,7 +130,7 @@
    "label": "Google Vertex AI",
    "max_input_per_1m": 4,
    "min_input_per_1m": 0.07,
-   "models": 37,
+   "models": 38,
    "provider": "vertex_ai"
   },
   {
