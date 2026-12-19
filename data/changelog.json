@@ -4229,6 +4229,16 @@
     },
     {
      "field": null,
+     "name": "System.ai.gpt 6 3 Astra",
+     "new": 8.00002,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-system-ai-gpt-6-3-astra",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Databricks Claude Fable 5 2",
      "new": 8.00002,
      "old": null,
@@ -4255,16 +4265,6 @@
      "pct": null,
      "provider": "Databricks",
      "slug": "databricks-system-ai-gpt-6-2-astra",
-     "type": "added"
-    },
-    {
-     "field": null,
-     "name": "System.ai.gpt 6 3 Astra",
-     "new": 8,
-     "old": null,
-     "pct": null,
-     "provider": "Databricks",
-     "slug": "databricks-system-ai-gpt-6-3-astra",
      "type": "added"
     },
     {
@@ -4649,6 +4649,16 @@
     },
     {
      "field": null,
+     "name": "Databricks Deepseek V4 1 Flash 1214 Fast",
+     "new": 0.50001,
+     "old": null,
+     "pct": null,
+     "provider": "Databricks",
+     "slug": "databricks-databricks-deepseek-v4-1-flash-1214-fast",
+     "type": "added"
+    },
+    {
+     "field": null,
      "name": "Databricks Gemini 3 1 Flash Lite Image",
      "new": 0.31248,
      "old": null,
@@ -4680,21 +4690,11 @@
     {
      "field": null,
      "name": "Databricks Deepseek V4 1 Flash 1214",
-     "new": 0.3,
+     "new": 0.24997,
      "old": null,
      "pct": null,
      "provider": "Databricks",
      "slug": "databricks-databricks-deepseek-v4-1-flash-1214",
-     "type": "added"
-    },
-    {
-     "field": null,
-     "name": "Databricks Deepseek V4 1 Flash 1214 Fast",
-     "new": 0.3,
-     "old": null,
-     "pct": null,
-     "provider": "Databricks",
-     "slug": "databricks-databricks-deepseek-v4-1-flash-1214-fast",
      "type": "added"
     },
     {
@@ -13369,8 +13369,8 @@
     }
    ],
    "count": 1336,
-   "date": "2026-12-18",
-   "generated_at": "2026-12-18T21:59:41.826859+00:00"
+   "date": "2026-12-19",
+   "generated_at": "2026-12-19T05:14:35.657967+00:00"
   },
   {
    "baseline": true,

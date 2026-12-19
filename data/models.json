@@ -1,7 +1,7 @@
 {
  "count": 1909,
  "docs": "Costs are USD per 1,000,000 tokens. Fields ending in _per_1m are per-million-token prices.",
- "generated_at": "2026-12-18T21:59:41.826859+00:00",
+ "generated_at": "2026-12-19T05:14:35.657967+00:00",
  "license": "CC BY 4.0 — attribution appreciated",
  "models": [
   {
@@ -14120,6 +14120,25 @@
    "url": "/model/databricks-databricks-gpt-6-astra"
   },
   {
+   "cached_input_per_1m": 0.39998,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 922000,
+   "input_per_1m": 8.00002,
+   "kind": "chat",
+   "max_output": 128000,
+   "name": "System.ai.gpt 6 3 Astra",
+   "output_per_1m": 40.00003,
+   "provider": "Databricks",
+   "provider_slug": "databricks",
+   "slug": "databricks-system-ai-gpt-6-3-astra",
+   "url": "/model/databricks-system-ai-gpt-6-3-astra"
+  },
+  {
    "cached_input_per_1m": 0.19999,
    "capabilities": {
     "prompt_caching": true,
@@ -14175,25 +14194,6 @@
    "provider_slug": "databricks",
    "slug": "databricks-system-ai-gpt-6-2-astra",
    "url": "/model/databricks-system-ai-gpt-6-2-astra"
-  },
-  {
-   "cached_input_per_1m": 0.4,
-   "capabilities": {
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true,
-    "vision": true
-   },
-   "context_window": 922000,
-   "input_per_1m": 8,
-   "kind": "chat",
-   "max_output": 128000,
-   "name": "System.ai.gpt 6 3 Astra",
-   "output_per_1m": 40,
-   "provider": "Databricks",
-   "provider_slug": "databricks",
-   "slug": "databricks-system-ai-gpt-6-3-astra",
-   "url": "/model/databricks-system-ai-gpt-6-3-astra"
   },
   {
    "cached_input_per_1m": 0.50001,
@@ -15248,6 +15248,25 @@
    "url": "/model/databricks-databricks-meta-llama-3-3-70b-instruct"
   },
   {
+   "cached_input_per_1m": 0.01001,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1048576,
+   "input_per_1m": 0.50001,
+   "kind": "chat",
+   "max_output": 384000,
+   "name": "Databricks Deepseek V4 1 Flash 1214 Fast",
+   "output_per_1m": 1.99997,
+   "provider": "Databricks",
+   "provider_slug": "databricks",
+   "slug": "databricks-databricks-deepseek-v4-1-flash-1214-fast",
+   "url": "/model/databricks-databricks-deepseek-v4-1-flash-1214-fast"
+  },
+  {
    "cached_input_per_1m": 0.03752,
    "capabilities": {
     "audio": true,
@@ -15361,44 +15380,6 @@
    "url": "/model/databricks-databricks-deepseek-v4-1-flash-1017"
   },
   {
-   "cached_input_per_1m": 0.006,
-   "capabilities": {
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true,
-    "vision": true
-   },
-   "context_window": 1000000,
-   "input_per_1m": 0.3,
-   "kind": "chat",
-   "max_output": 384000,
-   "name": "Databricks Deepseek V4 1 Flash 1214",
-   "output_per_1m": 1.2,
-   "provider": "Databricks",
-   "provider_slug": "databricks",
-   "slug": "databricks-databricks-deepseek-v4-1-flash-1214",
-   "url": "/model/databricks-databricks-deepseek-v4-1-flash-1214"
-  },
-  {
-   "cached_input_per_1m": 0.006,
-   "capabilities": {
-    "prompt_caching": true,
-    "reasoning": true,
-    "tools": true,
-    "vision": true
-   },
-   "context_window": 1048576,
-   "input_per_1m": 0.3,
-   "kind": "chat",
-   "max_output": 384000,
-   "name": "Databricks Deepseek V4 1 Flash 1214 Fast",
-   "output_per_1m": 1.2,
-   "provider": "Databricks",
-   "provider_slug": "databricks",
-   "slug": "databricks-databricks-deepseek-v4-1-flash-1214-fast",
-   "url": "/model/databricks-databricks-deepseek-v4-1-flash-1214-fast"
-  },
-  {
    "cached_input_per_1m": 0.02499,
    "capabilities": {
     "prompt_caching": true,
@@ -15414,6 +15395,25 @@
    "provider_slug": "databricks",
    "slug": "databricks-databricks-gpt-5-mini",
    "url": "/model/databricks-databricks-gpt-5-mini"
+  },
+  {
+   "cached_input_per_1m": 0.00497,
+   "capabilities": {
+    "prompt_caching": true,
+    "reasoning": true,
+    "tools": true,
+    "vision": true
+   },
+   "context_window": 1000000,
+   "input_per_1m": 0.24997,
+   "kind": "chat",
+   "max_output": 384000,
+   "name": "Databricks Deepseek V4 1 Flash 1214",
+   "output_per_1m": 1.00002,
+   "provider": "Databricks",
+   "provider_slug": "databricks",
+   "slug": "databricks-databricks-deepseek-v4-1-flash-1214",
+   "url": "/model/databricks-databricks-deepseek-v4-1-flash-1214"
   },
   {
    "cached_input_per_1m": 0.22001,
